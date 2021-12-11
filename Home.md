@@ -1,5 +1,3 @@
-# The Cuis CookBook
-
 A programming language cookbook is something like _StackOverflow_, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the **The Cuis Book** and **Learning-Cuis** more about this on the \[\[References\]\].
 
 *   **Reliability**. I am writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem, it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time.
