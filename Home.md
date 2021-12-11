@@ -106,7 +106,7 @@ Here are all the things that are totally unknown for anybody who never programme
 You should keep in mind that Smalltalk uses files but it is not based on files. I copy here  
 part of a _Juan_ mail to mailing list: "... The essential idea you need to be aware of when learning about all this is that Smalltalk uses files, but it is not file-based. What this means is that all the tools in the Smalltalk image (with the only exception of FileList and FileContentsBrowser) are NOT showing files, but **live objects**. The way them relate to files is usually not really important ...".
 
-*   \[\[How to Read or Write a text file\]\] (no streams, only strings)
+*   \[\[How to Read or Write a text file\]\] . without Streams, only Strings.
 *   \[\[How to Read or Write a text file with a Stream\]\]
 *   \[\[Read a file line by line\]\] . Or any general delimiter.
 *   \[\[Find the current directory, list it and move in the directory tree\]\]
@@ -147,7 +147,7 @@ programs that solve the most diverse issues. Do you want to know how much free s
 How many wireless networks your computer can see? Run a R script to make a fantastic plot? These and thousands  
 other things are possible once you are able to leverage the power of Unix from Cuis.
 
-You can perform this kind of operations with the module `OSProcess` included in Cuis or with the external package 'CommandShell\`. The second is easier the first is more lower level.
+You can perform this kind of operations with the module `OSProcess` included in Cuis or with the external package `CommandShell`. The second is easier the first is more lower level.
 
 *   \[\[Traps and pitfalls specific to running external programs\]\]
 *   \[\[Run a program with OSProcess\]\]
@@ -176,12 +176,11 @@ This section is about setting Cuis to start up in the way you like it, on any im
 
 ## Scripting with Cuis
 
-Is it possible to make Unix scripts with Cuis? Does it makes sense? This section explores these subject.
+Is it possible to make Unix scripts with Cuis? Does it make any sense? This section explores these subject.
 
 ## Delivering an application written in Cuis
 
-This sections explores ways in which you can have other people, non programmers, use the  
-your latest application.
+This sections explores ways in which you can have other people, non programmers, use the your coolest applications.
 
 # Morphic Cookbook
 
