@@ -1,20 +1,16 @@
-= Welcome to the Cuis-Smalltalk-Dev wiki!= 
+# The Cuis CookBook
 
 Here you find technical information and notes about Cuis-Smalltalk.
 
 For a gentle and structured introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
 
-* The content of this Wiki is **open**, in the sense that every article is **independent** and may be written by a different author. 
-* Authors are invited to **sign** their document, at the end. Maybe to write also the date and the Cuis image the precedure was tested on.
-* Being all this **experimental** Nicola asks you not to change the chapter structure nor the articles order. This will be changed by Nicola or Hilaire, or Ken and whoever may want to do it, but let's agree about it in the mailing list. Chaos lurks behind the corner.
 * **Reliability**. Nicola (me) is writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem or it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time. 
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
 * **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
 
 
-= Install, start up... Cuis and its environment = 
+## Installation and start up ##
 
-== Installation and start up ==
 * [[Install and run Cuis in Windows]]
 * [[Install and run Cuis in the Mac]]
 * [[Install and run Cuis in Linux]]
@@ -25,7 +21,7 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[How to keep Cuis updated]]
 * [[How to load the most recent changes Juan made to Cuis-Smalltalk-Dev]]
 
-== Cuis in its environment ==
+## Cuis in its environment ##
 
 * [[What is a .image file?]]
 * [[What is a .changes file?]]
@@ -33,15 +29,13 @@ For a gentle and structured introduction to Cuis-Smalltalk, you should visit its
 * [[What is a .log file?]]
 * [[What is release of the image and VM I am running?]]
 
-=== Scripting ===
+## Scripting ##
 
 * [[Do ENV variables affects cuis ?]]
 * [[How do I pass a string to be executed by Cuis when it boots ?]]
 * [[How do I pass a file to be executed by Cuis when it boots ?]]
 
-= Programming Cookbook=  
-
-== Things unique to Cuis and/or Smalltalk ==
+## Things unique to Cuis and/or Smalltalk ##
 
 Here are all the things that are totally unknown for anybody who never programmed in any Smalltalk.
 
@@ -229,10 +223,11 @@ This notes are taken reading the wonderful document "The HitcHiker's guide to th
 * Any author feel free to add their title here. Please sign the essay with your name, possibly also in the title. Ex. *Understanding the random number generator by Mr.J.White*.
 * The essay is your little book, I [NM] am not going to modify your text. 
 * We may find a better and standard position for this kind documents in the future.
-== List of essays == 
+
+## List of essays ##
 * [[Understanding FFI by.XXX.]] This eassay ... is about ... 
 
-= TODO =
+## TODO ##
 
 These are reminders for [NM] about things to do in the Cookbook
 
