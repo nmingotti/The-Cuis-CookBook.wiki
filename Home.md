@@ -1,13 +1,10 @@
 # The Cuis CookBook
 
-Every programmer knows what a cookbook is, it is something like *StackOverflow*, without the digging part and the try&pray experience. 
+A programming language cookbook is something like *StackOverflow*, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the **The Cuis Book** and **Learning-Cuis** more about this on the [[References]].
 
-For a gentle and structured introduction to Cuis-Smalltalk, you should visit [Learning Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis) and/or read [The Cuis Book](https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book). 
-
-* **Reliability**. Nicola (me) is writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem or it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time. 
+* **Reliability**. I am writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem, it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time. 
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
-* **Exercises**. Authors are invited to leave a set of exercises at the end of  each page. Where it makes sense.
-
+* **Contribution**. If you wish to contribute send me a pull request.
 
 ## Installation and start up ##
 
@@ -132,7 +129,6 @@ part of a *Juan* mail to mailing list: "... The essential idea you need to be aw
 * [[Run a new process]]
 * [[Kill a process]]
 
-== .... ==
 
 ## Uncategorized useful features ##
 
