@@ -5,6 +5,9 @@ A programming language cookbook is something like _StackOverflow_, without the d
 *   **Contribution**. If you wish to contribute send me a pull request.
 *   **Copyright**. You have the right to read, print for your own use and contribute to the document. You can make external links to this document. You can not copy the document and make it available somewhere else on the Internet. You can't claim ownership. You can't bring the document to an editor and publish it. I, as the author of more than 99% of the words here displayed retain all rights as well as the right to change these rules.
 
+*   \[\[Introduction\]\]. What you should expect from this book and the reason why I am writing it. 
+*   \[\[Why Smalltalk?\]\]. For what reason should you learn another programming language which is also not so popular.
+
 ## Installation and start up
 
 *   \[\[Install and run Cuis in Windows\]\]
