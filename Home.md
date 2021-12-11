@@ -10,7 +10,7 @@ A programming language cookbook is something like _StackOverflow_, without the d
 *   \[\[Install and run Cuis in Windows\]\]
 *   \[\[Install and run Cuis in the Mac\]\]
 *   \[\[Install and run Cuis in Linux\]\]
-*   \[Run Cuis in the Web Browser. (SqueakJS)\](Run-Cuis-in-the-Web-Browser.-(SqueakJS).md)
+*   \[Run Cuis in the Web Browser. (SqueakJS)\](Run-Cuis-in-the-Web-Browser.-(SqueakJS))
 *   \[\[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)\]\]
 *   \[\[Run Cuis in a remote server. (Linux) \]\]
 *   \[\[Run Cuis on the metal: without Operating System\]\]
