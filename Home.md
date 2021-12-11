@@ -10,21 +10,20 @@ A programming language cookbook is something like _StackOverflow_, without the d
 *   \[\[Install and run Cuis in Windows\]\]
 *   \[\[Install and run Cuis in the Mac\]\]
 *   \[\[Install and run Cuis in Linux\]\]
-*   \[\[Run Cuis in the Web Browser. (SqueakJS)\]\]
-*   Run Cuis in the Web Browser. (SqueakJS)
+*   [Run Cuis in the Web Browser. (SqueakJS)](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-Cuis-in-the-Web-Browser.-%28SqueakJS%29)
 *   [Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-Cuis-in-a-ARM-platform%2C-RPi%2C-BeagleBone-and-similar.-%28Linux%29)
 *   \[\[Run Cuis in a remote server. (Linux) \]\]
 *   \[\[Run Cuis on the metal: without Operating System\]\]
 *   \[\[How to keep Cuis updated\]\]
-*   \[\[How to load the most recent changes Juan made to Cuis-Smalltalk-Dev\]\]
+*   [How to load the most recent changes Juan made to Cuis-Smalltalk-Dev](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-load-the-most-recent-changes-Juan-made-to-Cuis-Smalltalk-Dev)
 
 ## Cuis in its environment
 
 *   \[\[What is a .image file?\]\]
 *   \[\[What is a .changes file?\]\]
-*   \[\[What is a .user.changes file?\]\]
-*   \[\[What is a .log file?\]\]
-*   \[\[What is release of the image and VM I am running?\]\]
+*   [What is a .user.changes file?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-a-.user.changes-file%3F)
+*   [What is a .log file?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-a-.log-file%3F)
+*   [What is release of the image and VM I am running?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-release-of-the-image-and-VM-I-am-running%3F)
 
 ## Scripting
 
