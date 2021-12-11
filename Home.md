@@ -1,8 +1,8 @@
 # The Cuis CookBook
 
-Here you find technical information and notes about Cuis-Smalltalk.
+Every programmer knows what a cookbook is, it is something like *StackOverflow*, without the digging part and the try&pray experience. 
 
-For a gentle and structured introduction to Cuis-Smalltalk, you should visit its [https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis] web page and/or read [https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book].
+For a gentle and structured introduction to Cuis-Smalltalk, you should visit [Learning Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis Learning-Cuis) and/or read [The Cuis Book](https://github.com/Cuis-Smalltalk/TheCuisBook The Cuis Book). 
 
 * **Reliability**. Nicola (me) is writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem or it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time. 
 * **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles. 
@@ -51,7 +51,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Interaction tricks]] . Those little keyboard/mouse shortcut you may find useful.
 * [[Traps and pitfalls for polyglot developers]] . If you know more programming languages this page is for you.
 
-== About a general Class and Object ==
+## About a general Class and Object ##
 
 * [[Create automatically all accessor for your new Class]]
 * [[Change the way an Object is printed]]
@@ -61,11 +61,11 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Discover in what package a Class lives]]
 * [[Follow step bye how a method call gets resolved. Example-1]]
 
-== Data Structures ==
+## Data Structures ##
 
 * Fundamentals: [[numbers, strings and symbols]]
 
-=== Strings ===
+### Strings ###
 * [[What Strings are made of and how]]
 * [[String escape]]
 * [[Automatically escape a complex string]]
@@ -84,18 +84,18 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Convert strings from/to Utf8]]
 * [[Jump to the next level of power, use Regex]] . Last in the list for complexity, but should be first for power, don't overlook this.
 
-=== Collections ===
+### Collections ###
 * [[The things you may call a List]] -- STARTED
 * [[Array]] 
 * [[Dictionary a.k.a. Hash Table]]
 
-== Streams ==
+## Streams ##
 
 * [[Make a stream from a string]], for reading.
 * [[Write a long String with a Stream]]
 
 
-== Date and time == 
+## Date and time ##
 
 * [[Get the current date and time]]
 * [[Format date and time as you like most]]
@@ -106,7 +106,7 @@ Here are all the things that are totally unknown for anybody who never programme
 * [[Measure how much time it takes to run a code block]]
 
 
-== Files and directories ==
+## Files and directories ##
 
 You should keep in mind that Smalltalk uses files but it is not based on files. I copy here
 part of a *Juan* mail to mailing list: "... The essential idea you need to be aware of when learning about all this is that Smalltalk uses files, but it is not file-based. What this means is that all the tools in the Smalltalk image (with the only exception of FileList and FileContentsBrowser) are NOT showing files, but **live objects**. The way them relate to files is usually not really important ...".
@@ -125,7 +125,7 @@ part of a *Juan* mail to mailing list: "... The essential idea you need to be aw
 * [[Get the directory where a Class (its Package) is stored]]
 * [[Where is the image file? Where is the VM?]]
 
-== Processes ==
+## Processes ##
 
 * [[Smalltalk processes are not Unix processes]]
 * [[See the list of running processes]]
@@ -134,7 +134,7 @@ part of a *Juan* mail to mailing list: "... The essential idea you need to be aw
 
 == .... ==
 
-== Uncategorized useful features ==
+## Uncategorized useful features ##
 
 * [[Quick exception handling]], equivalent of Python `try ... except`
 * [[Assertions]]
@@ -147,7 +147,7 @@ part of a *Juan* mail to mailing list: "... The essential idea you need to be aw
 * [[How to invoke the garbage collector]]
 * [[Adapt newline characters to Cuis standard]]  
 
-== Run external programs ==
+## Run external programs ##
 
 If you run Cuis in Linux/Unix, at to some extent also in the Mac, you can use thousands of already written shell 
 programs that solve the most diverse issues. Do you want to know how much free space is available on the disk? 
@@ -161,22 +161,21 @@ You can perform this kind of operations with the module `OSProcess` included in 
 * [[Run a program with CommandShell]]
 
 
-== Networking and the Web ==
+## Networking and the Web ##
 
 * [[How to ping a computer]]
 * [[How to discover the IP of a given hostname]]
 * [[How to get a webpage content]]
 
 
-== Databases ==
+## Databases ##
 
 * [[Talk to PostgreSQL]]
 * [[Talk to MongoDB]]
 * [[Talk to SQlite]] 
 
-== .... ==
 
-== Scripting Cuis  ==
+## Scripting Cuis  ##
 
 This section is about setting Cuis to start up in the way you like it, on any image you may want to boot.
 
@@ -185,17 +184,17 @@ This section is about setting Cuis to start up in the way you like it, on any im
 * [[Stop the system from asking to save the image on pressing Cuis World->Quit]]
 * [[An example of customized Cuis startup]] Requires only one executable script file ! 
 
-== Scripting with Cuis ==
+## Scripting with Cuis ##
 
 Is it possible to make Unix scripts with Cuis? Does it makes sense? This section explores these subject.
 
-== Delivering an application written in Cuis ==
+## Delivering an application written in Cuis ##
 
 This sections explores ways in which you can have other people, non programmers, use the 
 your latest application. 
 
 
-= Morphic Cookbook= 
+# Morphic Cookbook #
 
 * [[ Basic operations with Morphs ]]
 * [[ Kill a Morph ]] . A few ways to do destroy a Morph.
@@ -204,32 +203,23 @@ your latest application.
 * [[ Application. Convert a color image to black and white ]]
 * [[ Application. Show contours in an image ]]
 
-= The compiler =
+# The compiler #
 This notes are taken reading the wonderful document "The HitcHiker's guide to the Smalltalk Compiler" by Vassili Bykov,  [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/HitchHikersCompiler.md) .
 * [[The Cuis scanner]]. 
 * [[The Cuis parser]].
 * [[See the compiled code]]. 
 
-= Virtual Machine=
+# The Virtual Machine #
 * [[Building the Virtual Machine]] 
 * Building the [[VectorGraphcis plugin]]
 * [[Choosing between FFI and plugin]]
 
-= Applications built on Cuis =
+# Applications built on Cuis #
 * [[DrGeo]] 
-
-= Essays =
-* Essays are documents that explore a subject in a level of depth greater than a typical cookbook recipe. 
-* Any author feel free to add their title here. Please sign the essay with your name, possibly also in the title. Ex. *Understanding the random number generator by Mr.J.White*.
-* The essay is your little book, I [NM] am not going to modify your text. 
-* We may find a better and standard position for this kind documents in the future.
-
-## List of essays ##
-* [[Understanding FFI by.XXX.]] This eassay ... is about ... 
 
 ## TODO ##
 
-These are reminders for [NM] about things to do in the Cookbook
+These are reminders for me about things to do in the Cookbook
 
 * Page about ';' -- '::' -- 'yourself'.
 * Video about installation of Cuis, not so easy the first time
