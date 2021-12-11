@@ -1,12 +1,15 @@
 A programming language cookbook is something like _StackOverflow_, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the **The Cuis Book** and **Learning-Cuis** more about this on the [References](References).
 
-*   **Reliability**. I am writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem, it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time.
-*   **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles.
-*   **Contribution**. If you wish to contribute send me a pull request.
-*   **Copyright**. You have the right to read, print for your own use and contribute to the document. You can make external links to this document. You can not copy the document and make it available somewhere else on the Internet. You can't claim ownership. You can't bring the document to an editor and publish it. I, as the author of more than 99% of the words here displayed retain all rights as well as the right to change these rules.
+**Reliability**. I am writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem, it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time.
 
-*   \[\[Introduction\]\]. What you should expect from this book and the reason why I am writing it. 
-*   \[\[Why Smalltalk?\]\]. For what reason should you learn another programming language which is also not so popular.
+**Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles.
+
+**Contribution**. If you wish to contribute send me a pull request.
+
+**Copyright**. You have the right to read, print for your own use and contribute to the document. You can make external links to this document. You can not copy the document and make it available somewhere else on the Internet. You can't claim ownership. You can't bring the document to an editor and publish it. I, as the author of more than 99% of the words here displayed retain all rights as well as the right to change these rules.
+
+*   [Introduction](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction). What you should expect from this book and the reason why I am writing it. 
+*   [Why Smalltalk?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Why-Smalltalk%3F). For what reason should you learn another programming language which is also not so popular.
 
 ## Installation and start up
 
