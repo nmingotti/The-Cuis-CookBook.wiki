@@ -207,7 +207,7 @@ This notes are taken reading the wonderful document "The HitcHiker's guide to th
 
 # Applications built on Cuis
 
-*   \[\[DrGeo\]\]
+*   \[DrGeo\](DrGeo.md)
 
 ## TODO
 
