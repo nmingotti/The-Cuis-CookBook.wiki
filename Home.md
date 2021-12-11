@@ -6,8 +6,8 @@ A programming language cookbook is something like _StackOverflow_, without the d
 
 ## Installation and start up
 
-*   [Install and run Cuis in Windows](Install and run Cuis in Windows)
-*   [Install and run Cuis in the Mac](Install and run Cuis in the Mac)
+*   \[\[Install and run Cuis in Windows\]\]
+*   \[\[Install and run Cuis in the Mac\]\]
 *   \[\[Install and run Cuis in Linux\]\]
 *   \[\[Run Cuis in the Web Browser. (SqueakJS)\]\]
 *   \[\[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)\]\]
