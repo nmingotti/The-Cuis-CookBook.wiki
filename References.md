@@ -1,8 +1,23 @@
-This is not just a list of books and media, it is what I personally used (and I am still using) to learn Smalltalk and Cuis-Smalltalk in particular.
+This is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
 
+**ATTENTION**. A lot of books listed below are **available for free** [here](http://stephane.ducasse.free.fr/FreeBooks.html), a collection made by _Stephane Duasse_ (the founder of Pharo).  I prefer to buy the printed copy anyway but having the possibility of reading the pdf in the iPad at night or before buying the printed copy is a great thing. I big _merci_ to Stephan, there is a donate button on the page. 
+
+*   **Learn Smalltalk with ProfStef**. You can do it online now [here](https://amber-lang.net/learn.html), when I did it was a sequence of instruction to run into a Pharo Workspace.
+*   **Squeak by Example**. Squeak is a father of all open source Smalltalk. Download the most recent release.
+*   **Squeak open personal computing and multimedia**, by _Guzdial_ & _Rose_. Two books, really outdated but good to have an idea of what you can do (and you could do in early 2000 with Smalltalk)
+*   [StackOverflow](https://stackoverflow.com/search?q=smalltalk). There I got some questions answered when I was at the very beginning. I
+*   The Squeak mailing list. 
+*   The Cuis-Smalltalk mailing list. 
 *   [The Cuis Book](https://github.com/Cuis-Smalltalk/TheCuisBook). it is probably the first place to start from if you are a beginner in Smalltalk.
 *   [Learning Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis). A lot of useful things.
-*   **Squeak by Example**. There are differences between Squeak and Cuis, but up to the Morphic part and Packages. XXX-add-link-XX
-*   **Smalltalk by Example** by _Alec Sharp_. If you are good at programming in at least another language this book is a must. XXX-add-linkn-XXX
-*   **Smalltalk, an introduction to application development using VisualWorks** by _Hopkins_ and _Horan_. Another excellent book comparable with "Smalltalk by Example". XXX-addlink-XXX
-*   ProfSteph Pharo jump start introduction. XXX-add-link-improve-description-XXX
+*   **Cuis Documentation directory**, see [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/tree/master/Documentation). 
+*   **Smalltalk by Example** by _Alec Sharp_. If you are good at programming in at least another language this book is a must. 
+*   **Inside Smalltalk** by _Lalonde & Pugh_. Really good book. There are 2 volumes. I red mostly Vol.1. 
+*   **Byte Magazine** August 1981 issue is fully dedicated to Smalltalk. There are several articles touching different topics. A must have, It is still referenced today. 
+*   **Smalltalk, an introduction to application development using VisualWorks** by _Hopkins_ and _Horan_. Another excellent book comparable with "Smalltalk by Example" maybe a bit lighter. 
+*   **The Hitchhiker's guide to the Smalltalk Compiler** by _Vassili Bykov_. You can find a version in the Cuis Documentation, [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/HitchHikersCompiler.md). 
+
+### Book that still I could not read well or very partially
+
+*   **Smalltalk-80, the language and its implementation** by _Goldberg_ and _Robson_. Called The Blue Book, it is considered a bible. It is not what you want to use to learn how to program in Cuis, at least at the beginning.
+*   ... there is a collection of little books I was told about, made at the end of the '90. At the moment i don't remember the title but they have a huge reputation.
