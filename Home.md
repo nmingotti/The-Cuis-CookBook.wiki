@@ -28,24 +28,24 @@ A programming language cookbook is something like _StackOverflow_, without the d
 ## Scripting
 
 *   \[\[Do ENV variables affects cuis ?\]\]
-*   \[\[How do I pass a string to be executed by Cuis when it boots ?\]\]
+*   [How do I pass a string to be executed by Cuis when it boots ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-pass-a-string-to-be-executed-by-Cuis-when-it-boots-%3F)
 *   \[\[How do I pass a file to be executed by Cuis when it boots ?\]\]
 
 ## Things unique to Cuis and/or Smalltalk
 
 Here are all the things that are totally unknown for anybody who never programmed in any Smalltalk.
 
-*   \[\[How can I make X ? Learn to fish in Smalltalk \]\]
-*   \[\[First things first: 1+1 and "Hello World"\]\]
-*   How can I type in a basic object ? Know the \[\[literals\]\] !
+*   [How can I make X ? Learn to fish in Smalltalk](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-can-I-make-X-%3F-Learn-to-fish-in-Smalltalk)
+*   [First things first: 1+1 and "Hello World"](https://github.com/nmingotti/The-Cuis-CookBook/wiki/First-things-first%3A-1-1-and-%22Hello-World%22)
+*   How can I type in a basic object ? Know the [literals](https://github.com/nmingotti/The-Cuis-CookBook/wiki/literals) !
 *   \[\[You want something to get done? Ask an object to do it!\]\]
-*   \[\[How do I define a function?\]\]
-*   \[\[How do I create my own Class with some methods inside it?\]\]
-*   \[\[What is a package? How do I create, load and unload one?\]\]
-*   \[\[My project needs to add a method to somebody else Class, how do I do it ?\]\]
-*   \[\[Learn how to use the Transcript\]\] . This is really important, better you take a peek.
-*   \[\[Interaction tricks\]\] . Those little keyboard/mouse shortcut you may find useful.
-*   \[\[Traps and pitfalls for polyglot developers\]\] . If you know more programming languages this page is for you.
+*   [How do I define a function?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-define-a-function%3F)
+*   [How do I create my own Class with some methods inside it?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-create-my-own-Class-with-some-methods-inside-it%3F)
+*   [What is a package? How do I create, load and unload one?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-a-package%3F-How-do-I-create%2C-load-and-unload-one%3F)
+*   [My project needs to add a method to somebody else Class, how do I do it ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/My-project-needs-to-add-a-method-to-somebody-else-Class%2C-how-do-I-do-it-%3F)
+*   [Learn how to use the Transcript](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Learn-how-to-use-the-Transcript) . This is really important, better you take a peek.
+*   [Interaction tricks](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Interaction-tricks) . Those little keyboard/mouse shortcut you may find useful.
+*   [Traps and pitfalls for polyglot developers](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-for-polyglot-developers) . If you know more programming languages this page is for you.
 
 ## About a general Class and Object
 
