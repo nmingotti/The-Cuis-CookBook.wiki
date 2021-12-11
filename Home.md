@@ -1,4 +1,4 @@
-A programming language cookbook is something like _StackOverflow_, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the **The Cuis Book** and **Learning-Cuis** more about [this](References) on the [References](References).
+A programming language cookbook is something like _StackOverflow_, without the digging part and the try&pray experience. For a gentle and structured introduction to Cuis-Smalltalk, you should start with the **The Cuis Book** and **Learning-Cuis** more about this on the [References](References).
 
 *   **Reliability**. I am writing this notes while learning Cuis. Some of what I write may not be the best way to solve the problem, it may not even be correct. Be patient, double check! Since I use these recipes myself I am going to improve them in time.
 *   **Sorting principles**. Topics order is intended to go from easy to difficult. From frequently necessary to rarely used. From needed at the beginning of the programming experience to needed by black belts. These three forces, as the 3 laws of robotics, regulate what chapter goes toward the top of the document. They hold also for sub-chapters and articles.
@@ -6,8 +6,8 @@ A programming language cookbook is something like _StackOverflow_, without the d
 
 ## Installation and start up
 
-*   \[\[Install and run Cuis in Windows\]\]
-*   \[\[Install and run Cuis in the Mac\]\]
+*   [Install and run Cuis in Windows](Install and run Cuis in Windows)
+*   [Install and run Cuis in the Mac](Install and run Cuis in the Mac)
 *   \[\[Install and run Cuis in Linux\]\]
 *   \[\[Run Cuis in the Web Browser. (SqueakJS)\]\]
 *   \[\[Run Cuis in a ARM platform, RPi, BeagleBone and similar. (Linux)\]\]
