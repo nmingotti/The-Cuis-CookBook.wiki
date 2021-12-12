@@ -9,7 +9,7 @@ A programming language cookbook is something like _StackOverflow_, without the d
 **Copyright**. You have the right to read, print for your own use and contribute to the document. You can make external links to this document. You can not copy the document and make it available somewhere else on the Internet. You can't claim ownership. You can't bring the document to an editor and publish it. I, as the author of more than 99% of the words here displayed retain all rights as well as the right to change these rules.
 
 *   [Introduction](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction). What you should expect from this book and the reason why I am writing it. STARTED.
-*   [Why Smalltalk?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Why-Smalltalk%3F). For what reason should you learn another programming language which is also not so popular. Read on, there are very good reasons. STARTED. 
+*   [Why Smalltalk?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Why-Smalltalk%3F). For what reason should you learn another programming language which is also not so popular. Read on, there are very good reasons. STARTED.
 
 ## Installation and start up
 
@@ -156,15 +156,15 @@ other things are possible once you are able to leverage the power of Unix from C
 
 You can perform this kind of operations with the module `OSProcess` included in Cuis or with the external package `CommandShell`. The second is easier the first is more lower level.
 
-*   \[\[Traps and pitfalls specific to running external programs\]\]
-*   \[\[Run a program with OSProcess\]\]
-*   \[\[Run a program with CommandShell\]\]
+*   [Traps and pitfalls specific to running external programs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-specific-to-running-external-programs)
+*   [Run a program with OSProcess](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-a-program-with-OSProcess)
+*   [Run a program with CommandShell](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-a-program-with-CommandShell)
 
 ## Networking and the Web
 
-*   \[\[How to ping a computer\]\]
-*   \[\[How to discover the IP of a given hostname\]\]
-*   \[\[How to get a webpage content\]\]
+*   [How to ping a computer](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-ping-a-computer)
+*   [How to discover the IP of a given host name](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-discover-the-IP-of-a-given-hostname)
+*   [How to get a webpage content](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-get-a-webpage-content)
 
 ## Databases
 
