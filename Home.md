@@ -8,8 +8,8 @@ A programming language cookbook is something like _StackOverflow_, without the d
 
 **Copyright**. You have the right to read, print for your own use and contribute to the document. You can make external links to this document. You can not copy the document and make it available somewhere else on the Internet. You can't claim ownership. You can't bring the document to an editor and publish it. I, as the author of more than 99% of the words here displayed retain all rights as well as the right to change these rules.
 
-*   [Introduction](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction). What you should expect from this book and the reason why I am writing it.
-*   [Why Smalltalk?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Why-Smalltalk%3F). For what reason should you learn another programming language which is also not so popular. Read on, there are very good reasons.
+*   [Introduction](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction). What you should expect from this book and the reason why I am writing it. STARTED.
+*   [Why Smalltalk?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Why-Smalltalk%3F). For what reason should you learn another programming language which is also not so popular. Read on, there are very good reasons. STARTED. 
 
 ## Installation and start up
 
