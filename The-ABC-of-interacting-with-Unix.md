@@ -9,11 +9,11 @@ UnixProcess thisOSProcess .     "=>  a UnixProcess with pid 14751 "
 
 ```smalltalk
 ". get the current working directory of the shell when it run Cuis "
-UnixProcess thisOSProcess getCwd. " '/home/p/prog/cuis-project' "
+UnixProcess thisOSProcess getCwd.     "=> '/home/p/prog/cuis-project' "
 
 ". get the pid of the Cuis process and his father pid "
-UnixProcess thisOSProcess pid. " 14751 "
-UnixProcess thisOSProcess ppid. " 14750 "
+UnixProcess thisOSProcess pid.        "=> 14751 "
+UnixProcess thisOSProcess ppid.       "=> 14750 "
 
 " ------------
 from here on there are class method shortcuts that let you type less 
@@ -35,6 +35,8 @@ UnixProcess arguments .
 "=>  #('Cuis-Smalltalk-Dev/Cuis5.0-4975.image' '-d' 'Preferences veryBigFonts.') "
 
 ". get stdin, stdout, stderr "
+". observe that by default, as of now, stdout and stdrr are both copied to Transcript 
+   but only stderr will go printed into the shell which runs Cuis. "
 UnixProcess stdOut nextPutAll: 'Hello world ! '. 
-UnixProcess stdErr nextPutAll: 'Hello world ! '. 
+UnixProcess stdErr nextPutAll: 'Hello world ! '.    
 ```
