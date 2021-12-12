@@ -157,7 +157,7 @@ other things are possible once you are able to leverage the power of Unix from C
 You can perform this kind of operations with the module `OSProcess` included in Cuis or with the external package `CommandShell`. The second is easier the first is more lower level.
 
 *   [Traps and pitfalls specific to running external programs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-specific-to-running-external-programs)
-*   [The ABC of interacting with Unix](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-ABC-of-interacting-with-Unix) . Find this process `pid`, `ARV`, `ENV` variables, `stdin`, `stdout`, `stderr` and all those fundamental things.
+*   [The ABC of interacting with Unix](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-ABC-of-interacting-with-Unix) . Find this process `pid`, `ARGV`, `ENV` , `stdin`, `stdout`, `stderr` ... and all those fundamental things.
 *   [Run a program with OSProcess](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-a-program-with-OSProcess)
 *   [Run a program with CommandShell](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-a-program-with-CommandShell)
 
