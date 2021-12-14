@@ -1,1 +1,2 @@
-* I made a video to decribe the procedure and I guess it the easiest way to learn it.
+*   I made a **video** to decribe the procedure and I guess it the easiest way to learn it, see [here](https://youtu.be/ydrqIxAf2II). 
+*   There is also an **official text description** that will be always updated more frequently than the video, see [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/GettingStarted.md).
