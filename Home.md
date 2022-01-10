@@ -212,7 +212,7 @@ This notes are taken reading the wonderful document "The HitcHiker's guide to th
 *   \[\[Building the Virtual Machine\]\]
 *   Building the \[\[VectorGraphcis plugin\]\]
 *   \[\[Choosing between FFI and plugin\]\]
-*   [Run a script with a proper window title](Run a script with a proper window title)
+*   [Run a script with a proper window title](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Run-a-script-with-a-proper-window-title) 
 
 # Applications built on Cuis
 
