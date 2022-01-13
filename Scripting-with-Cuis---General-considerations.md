@@ -1,9 +1,9 @@
 NOT COMPLETE ! ADDING THOUGHTS AS THEY COME
 
-*   **What is a script ?** 
+*   **What is a script ?**
     *   It is a program, in general a program that is not too large or complex.
 *   **So Cuis can be good for that ?**
-    *   Umm, yes, but Smalltalk starts to show its power when the program begins to be complex. It it can be solved in 10 bash lines, just make an ".sh" file, be practical !
+    *   Umm, yes, but Smalltalk starts to show its power when the program begins to be complex. If it can be solved in 10 bash lines, just make an ".sh" file, be practical !
 *   **Again, what is a script ?** In reality a script can be two very different things:
     1.  **(type-a)** A script can be a sequence of shell commands combined with a more or less thick logic binding them.
         1.  Example-1. Computer, ssh to the vpn servers and show me the list of last 100 accesses.
@@ -13,13 +13,13 @@ NOT COMPLETE ! ADDING THOUGHTS AS THEY COME
     2.  **(type-b)** A script can be just a program which does not use shell commands at all and it can also be not so short.
         1.  Example-1. The user "robot" receives all mails from the SolarLog machines reformat them in a decent way and deliver me and the maintenance guy all the messages in a bunch at 11:00 in the evening.
         2.  ....
-*   **So finally, what is a script ?** 
+*   **So finally, what is a script ?**
     *   A script is a program that is not compiled. When the machine runs it, it picks up the source code you wrote. It may then be pre-processed, byte-compiled and so forth, but the point here is: the machine picks up the code you wrote by hand. There seems to be a large agreement about this, a C program is hardly called a script, even if it does tiny stuff. Java, as well. C++, same business. etc.
-*   **Where do we script ?** 
+*   **Where do we script ?**
     *   In general we script Unix like systems since most of the stuff we do there can be done writing and executing command lines (type-a). Therefore, most of the time, we would like just to pack these command lines together and give this bunch a memorable name. But we can script wherever (type-b).
-*   **How do we do script in general ?** 
+*   **How do we do script in general ?**
     *   Since many times a script is just a sequence of shell command lines it is natural to write the script in the same language of your shell, that is .e.g bash, sh, ksh etc. When the script starts to become complex enough it might be more convenient to switch to a so called "scripting language", which should be a language who let us call decently shell commands but provide a better environment to describe the program logic, that is, to explain the computer what we want to do. Here comes: Perl, Ruby, Python, Tcl etc.
-*   **We need a reference for comparison, I will use Python**. 
+*   **We need a reference for comparison, I will use Python**.
     *   Python is not the greatest language to write a shell script because it was not borne to live in Unix and it does not have a super practical way to run shell command lines. On the other side, it is quite easy and a lot of people knows a bit of it, so let's focus on Python.
 *   **REQUIREMENTS**. The script is supposed to run, today and tomorrow, if you don't change its code, the OS does not get a major update and your disk is not full, the script is supposed to work. This is less trivial than you might think.
     *   **problem-1**. Cuis evolves fast and it is a "rolling-release" software, kind of like Arch Linux. This is a problem in the scripting world, a majority of scripts start with `#!/bin/sh` for a reason, because `sh` does not change.  The same arguments holds for `awk` and `perl5`, you can count there will never be a python2 --> python3 problem since nobody is going to change the core of those languages.
