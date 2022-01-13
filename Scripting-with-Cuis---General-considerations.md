@@ -46,9 +46,11 @@ NOT COMPLETE ! ADDING THOUGHTS AS THEY COME
         *   At the moment I don't use Smalltalk for scripting (type-a).
         *   I use Cuis Smalltalk for scripting (type-b)
             *   when the program can be complex enough
+            *   when I don't know very well what the program should do, I know there is a problem, I know I want to solve it, I know I don't want to do it by hand myself because it would be long and boring or impossible. I know i don't want a human to do it because it would be too much expensive, too much boring and the human would make a lot of mistakes. But I am also aware I don't know all the possible conditions nor I can predict them. What will happens during computations is partially open ended. You see, this is not the use case for normal programming language where when you start you should have a complete dominance of your problem. 
             *   when it must be changed several times because conditions changed.
             *   when it must be changed while it is running.
-            *   when i don't want to script to die in case of bug, i want to see what happened and fix it.
+            *   when I want to inspect it while it is working.
+            *   when i don't want to script to die in case of bug, i want to see what happened and fix it. (attention here, you pay for this, if the script does not restart in case of bug the users do not get the service)
             *   I don't update Cuis for services (kind of scripts that must be always running), I consider every script a little Smalltalk universe, closed and self consistent.
     *   **Should we do the same ?**
         *   I don't know, this is what i do, ask on the mailing list for other opinions.
