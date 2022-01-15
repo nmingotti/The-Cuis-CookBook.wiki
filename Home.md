@@ -136,6 +136,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 
 ## Uncategorized useful features
 
+*   [Call the debugger from a code location](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Call-the-debugger-from-a-code-location)
 *   \[\[Quick exception handling\]\], equivalent of Python `try ... except`
 *   \[\[Assertions\]\]
 *   \[\[Errors, raise and catch signals\]\]
