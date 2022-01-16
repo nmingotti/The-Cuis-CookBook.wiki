@@ -49,10 +49,11 @@ Here are all the things that are totally unknown for anybody who never programme
 *   [How do I create my own Class with some methods inside it?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-create-my-own-Class-with-some-methods-inside-it%3F)
 *   [What is a package? How do I create, load and unload one?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-a-package%3F-How-do-I-create%2C-load-and-unload-one%3F)
 *   [My project needs to add a method to somebody else Class, how do I do it ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/My-project-needs-to-add-a-method-to-somebody-else-Class%2C-how-do-I-do-it-%3F)
+*   [How to use Class variables](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-use-Class-variables). STARTED
 *   [Learn how to use the Transcript](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Learn-how-to-use-the-Transcript) . This is really important, better you take a peek.
 *   [Interaction tricks](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Interaction-tricks) . Those little keyboard/mouse shortcut you may find useful.
 *   [Traps and pitfalls for polyglot developers](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-for-polyglot-developers) . If you know more programming languages this page is for you.
-*   ["It didn't understand" can't happen](https://github.com/nmingotti/The-Cuis-CookBook/wiki/it-didn-t-understand-can-t-happen). The end of most your uncertainty. 
+*   ["It didn't understand" can't happen](https://github.com/nmingotti/The-Cuis-CookBook/wiki/it-didn-t-understand-can-t-happen). The end of most your uncertainty.
 
 ## About a general Class and Object
 
