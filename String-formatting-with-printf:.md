@@ -1,7 +1,6 @@
+**Problem**. How can I print out a text table? How can I format numbers with only 2 decimals? How can I pad a number to fixed with putting zeros in front of it?
 
-**Problem**. How can I print out a text table? How can I format numbers with only 2 decimals? How can I pad a number to fixed with putting zeros in front of it? 
-
-**Solution**. These and more little everyday problems can be solved with `String>>printf:` . See the examples below. 
+**Solution**. These and more little everyday problems can be solved with `String>>printf:` . See the examples below.
 
 ```smalltalk
 "to use :printf you must load this package"
@@ -27,9 +26,31 @@ Feature require:'Printf'
 ". classic newline "
 'line1\nline2' printf: nil. "=> 'line1
 line2' "
-
 ```
 
+*   Thousand separators and locales
+
+```smalltalk
+". print a number with default thousand separator, tested for %f and %d. "
+'%_0.2f' printf: {1234.567}     "=>  '1_234.56'  "
+
+". Change format for thousand separator and decimal separator " 
+PrintfNumberFormatDescriptor setUserThousandSeparatorTo: $, .
+'%_0.2f' printf: {1234.567}.  "=> '1,234.56' " 
+	
+". now let's print the number in the way it is considered 'normal' in Italy, for example " 
+PrintfNumberFormatDescriptor setUserThousandSeparatorTo: $. .
+PrintfNumberFormatDescriptor setUserDecimalSeparatorTo: $, .
+'%_0.2f' printf: {1234.567}   "=> '1.234,56' "
+	
+". and let's put back the default configuaration " 
+PrintfNumberFormatDescriptor setUserThousandSeparatorTo: nil .
+PrintfNumberFormatDescriptor setUserDecimalSeparatorTo: nil .
+'%_0.2f' printf: {1234.567}   "=> '1_234.56' " 
+```
+
+````smalltalk
+ 
 * You can see more options looking at `PrintFormatString>> <<`. 
 
 
@@ -38,15 +59,11 @@ line2' "
 ```smalltalk
 "?scientifig notation -- broken ?" 
 'scientific: %e' printf: 123345.1234.  " 'scientific: 123345.1' "
-```
-* Formatting a long number splitting it on thousands `%'`.
-* Align a string the center of a fixed space. (this is not available in C but it would be nice to have)
+````
 
+*   Formatting a long number splitting it on thousands `%'`.
+*   Align a string the center of a fixed space. (this is not available in C but it would be nice to have)
 
---------
+---
+
 Dr. Nicola Mingotti last updated on 06-Sep-2021. Tested in Cuis5.0-4834.image.
-
-
-
-
-
