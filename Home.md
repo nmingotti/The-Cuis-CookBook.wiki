@@ -225,8 +225,10 @@ This notes are taken reading the wonderful document "The HitcHiker's guide to th
 
 ## TODO
 
-These are reminders for me about things to do in the Cookbook
+These are reminders for me about things to do in the Cookbook or in Cuis
 
+*   **DEV**. SpellChecker, for text panes in Cuis. It would be useful to be able to spellcheck comments in code. I like to put comments, without spell checker they are so full of bugs they appear really untrustworthy. 
+*   Video about class variables. 
 *   Page about ';' -- '::' -- 'yourself'.
 *   Video about installation of Cuis, not so easy the first time
 *   Video about updating Cuis, not obvious
