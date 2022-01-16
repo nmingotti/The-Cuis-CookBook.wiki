@@ -52,7 +52,7 @@ Here are all the things that are totally unknown for anybody who never programme
 *   [Learn how to use the Transcript](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Learn-how-to-use-the-Transcript) . This is really important, better you take a peek.
 *   [Interaction tricks](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Interaction-tricks) . Those little keyboard/mouse shortcut you may find useful.
 *   [Traps and pitfalls for polyglot developers](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-for-polyglot-developers) . If you know more programming languages this page is for you.
-*   ["It didn't understand" can't happen](https://github.com/nmingotti/The-Cuis-CookBook/wiki/it-didn-t-understand-can-t-happen). The end of most your uncertainty. STARTED
+*   ["It didn't understand" can't happen](https://github.com/nmingotti/The-Cuis-CookBook/wiki/it-didn-t-understand-can-t-happen). The end of most your uncertainty. 
 
 ## About a general Class and Object
 
