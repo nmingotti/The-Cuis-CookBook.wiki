@@ -30,30 +30,34 @@ line2' "
 
 *   Thousand separators and locales
 ```smalltalk
-". print a number with default thousand separator, tested for %f and %d. "  
-'%\_0.2f' printf: {1234.567}     "=>  '1\_234.56'  "  
-  
+". print an integer with thousand separators "
+'%_d' printf: {1234}            "=> '1_234' "
+
+". print a float number with default thousand separator, tested for %f and %d. "  
+'%\_0.2f' printf: {1234.567}     "=>  '1\_234.56'  "
+
 ". Change format for thousand separator and decimal separator "   
 PrintfNumberFormatDescriptor setUserThousandSeparatorTo: $, .  
-'%\_0.2f' printf: {1234.567}.  "=> '1,234.56' "   
-  
+'%\_0.2f' printf: {1234.567}.  "=> '1,234.56' " 
+
 ". now let's print the number in the way it is considered 'normal' in Italy, for example "   
 PrintfNumberFormatDescriptor setUserThousandSeparatorTo: $. .  
 PrintfNumberFormatDescriptor setUserDecimalSeparatorTo: $, .  
-'%\_0.2f' printf: {1234.567}   "=> '1.234,56' "  
-  
+'%\_0.2f' printf: {1234.567}   "=> '1.234,56' "
+
 ". and let's put back the default configuaration "   
 PrintfNumberFormatDescriptor setUserThousandSeparatorTo: nil .  
 PrintfNumberFormatDescriptor setUserDecimalSeparatorTo: nil .  
-'%\_0.2f' printf: {1234.567}   "=> '1\_234.56' "   
-```
-  
+'%\_0.2f' printf: {1234.567}   "=> '1\_234.56' " 
+
+````
+
 ## Things that still do not work or are not implemented   
 * Formatting a number in scientific notation: \`%e\`, \`%E\`, \`%g\`.   
 ```smalltalk  
 "?scientifig notation -- broken ?"   
 'scientific: %e' printf: 123345.1234.  " 'scientific: 123345.1' "
-```
+````
 
 *   Formatting a number in scientific notation: \`%e\`, \`%E\`, \`%g\`.
 
