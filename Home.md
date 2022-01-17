@@ -203,6 +203,7 @@ This sections explores ways in which you can have other people, non programmers,
 *   \[\[ Drawing and pictures with the ImageMorph \]\]
 *   \[\[ Application. Convert a color image to black and white \]\]
 *   \[\[ Application. Show contours in an image \]\]
+*   [How to layout the Morphs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction-to-morphs-Layout) . This is the basic step to know prodromic to make your own GUI in Cuis. 
 
 # The compiler
 
@@ -227,8 +228,8 @@ This notes are taken reading the wonderful document "The HitcHiker's guide to th
 
 These are reminders for me about things to do in the Cookbook or in Cuis
 
-*   **DEV**. SpellChecker, for text panes in Cuis. It would be useful to be able to spellcheck comments in code. I like to put comments, without spell checker they are so full of bugs they appear really untrustworthy. 
-*   Video about class variables. 
+*   **DEV**. SpellChecker, for text panes in Cuis. It would be useful to be able to spellcheck comments in code. I like to put comments, without spell checker they are so full of bugs they appear really untrustworthy.
+*   Video about class variables.
 *   Page about ';' -- '::' -- 'yourself'.
 *   Video about installation of Cuis, not so easy the first time
 *   Video about updating Cuis, not obvious
