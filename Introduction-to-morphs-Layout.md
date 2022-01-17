@@ -1,30 +1,29 @@
 *   TODO. I'am going to make a video associated to this page tutorial, i think it will be much more wowing than reading what follows.
 *   So, first of all, **resources** you could use to enrich this text
     *   Read the Cuis **Terse Guide**, at the sections "Layout Morph" and "Layout Spec"
-    *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.0 and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser.
-
- make a layout Morph, which is just a container for other morphs
+    *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.0 and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also some of **Juan** documents around, but they tend to be terse. 
+*    make a layout Morph, which is just a container for other morphs
 
 ```
 lay1 _ LayoutMorph new.
 lay1 openInHand .
 ```
 
-". change the color "
+*     ". change the color "
 
 ```
 lay1 beRow :: borderWidth: 1 :: borderColor: (Color black) .
 lay1 color: (Color gray) .
 ```
 
-". image morph "
+*   ". image morph "
 
 ```
 im1 _ ImageMorph new.
 lay1 addMorph: im1.
 ```
 
-". add a first label "
+*   ". add a first label "
 
 ```
 lab1 _ LabelMorph new.
@@ -34,7 +33,7 @@ lab1 borderWidth: 1 :: borderColor: (Color black).
 lab1 layoutSpec
 ```
 
-". add a second label "
+*   ". add a second label "
 
 ```
 lab2 _ LabelMorph new.
@@ -43,7 +42,7 @@ lay1 addMorph: lab2.
 lab2 borderWidth: 1 :: borderColor: (Color red).
 ```
 
-". add a boxedMorph, which is just a morph with rectangular shape "
+*    ". add a boxedMorph, which is just a morph with rectangular shape "
 
 ```
 rec1 _ BoxedMorph new.
@@ -52,13 +51,13 @@ rec1 color: (Color cyan).
 rec1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
-". we choose a bad name .... let's delete the morph "
+*   ". we choose a bad name .... let's delete the morph "
 
 ```
 rec1 delete.
 ```
 
-". and re do it "
+*   ". and re do it "
 
 ```
 box1 _ BoxedMorph new.
@@ -67,16 +66,15 @@ box1 color: (Color cyan).
 box1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
-". enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still "
-
-". swap the row or column placement of the labels "
+*   ". enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still "
+*   ". swap the row or column placement of the labels "
 
 ```
 lay1 beColumn .
 lay1 beRow.
 ```
 
-". set sparation space between the morph, note that space from the borderis included "
+*   ". set sparation space between the morph, note that space from the borderis included "
 
 ```
 lay1 separation: 30.
