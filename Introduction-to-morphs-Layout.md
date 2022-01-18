@@ -1,4 +1,4 @@
-*   TODO. I'am going to make a video associated to this page tutorial, i think it will be much more wowing than reading what follows.
+*   I made a [video tutorial](https://youtu.be/ibP_qYYi6eU) mirroring this page content, i think it is much more fun and impressive than reading what follows. Reading is cool if you need to come back at some procedures, but sub-optimal if it is the first time you see this.
 *   So, first of all, **resources** you could use to enrich this text
     *   Read the Cuis **Terse Guide**, at the sections "Layout Morph" and "Layout Spec"
     *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.X and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also some of **Juan** documents around, but they tend to be terse.
