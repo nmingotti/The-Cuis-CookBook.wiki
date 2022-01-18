@@ -95,13 +95,11 @@ lay1 axisEdgeWeight: 0.5 .      " in the middle "
 *   **Exercise**. layout and vertical direction (beColumn) and re-run the last 3 lines.
 *   Up to now the submorphs are indifferent to the shape of their container, the LayoutMorph `lay1`. But this is not what you want in general, the most usual case is that you **want widgets to change their size according to the container windows**. To do that we use a **LayoutSpec** which tell the containing Layout how we want the widget to be represented inside it.
 *   **Exercise**. Open the Browser, go to the LayoutSpec class and read the comments.
-*   Let's **peek inside a LayoutSpec** to have an idea of what we can do with it **XXXXXTODO. add picture**
+*   Let's **peek inside a LayoutSpec** to have an idea of what we can do with it 
 
 ```smalltalk
 lab2 layoutSpec explore .   ". to have an idea of what we can change "
 ```
-
-![](https://user-images.githubusercontent.com/7042178/149908392-2475f49d-447f-4642-b47d-2f5b68b798ca.png)
 
 *   We want lab2 to take all possible available extra x-space. **ATTENTION**. Tweak the layout lay1 dimension manually with the mouse to be sure dimensions get recomputed.
 
