@@ -54,13 +54,13 @@ rec1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
 *   **Exercise**. Open the Browser and go to check who is the superclass of  LabelMorph
-*    We choose a bad name for the last variable .... let's **delete the morph** 
+*   We choose a bad name for the last variable .... let's **delete the morph**
 
 ```smalltalk
 rec1 delete.
 ```
 
-*   ... and re do it 
+*   ... and re do it
 
 ```smalltalk
 box1 _ BoxedMorph new.
@@ -69,7 +69,7 @@ box1 color: (Color cyan).
 box1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
-*   enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still 
+*   enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still
 *   swap the **row or column placement** of the submorphs
 
 ```smalltalk
@@ -83,7 +83,8 @@ lay1 beRow.
 lay1 separation: 30.
 ```
 
-". attracting side  "
+
+*   ". attracting side  "
 
 ```smalltalk
 lay1 axisEdgeWeight: 1.0 .      " left side "
@@ -91,38 +92,49 @@ lay1 axisEdgeWeight: 0.0 .      " right side, the default "
 lay1 axisEdgeWeight: 0.5 .      " in the middle "
 ```
 
-"EXRCISE: layout and vertical direction (beColumn) and re-run the last 3 lines  
+
+*   "EXRCISE: layout and vertical direction (beColumn) and re-run the last 3 lines  
 . some space has been added by previous operation and you should  
 rerun all lines from the beginning the get the 'real' result.  
 "
 
-". let's expand individual widgets "
+
+*   ". let's expand individual widgets "
 
 ```smalltalk
 lab2 layoutSpec explore .   ". to have an idea of what we can change "
 ```
+
+*   foo
 
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 1.0.  " take all posibble extra x-space "
 " -> change lay1 size manually to see it "
 ```
 
+
+*   foo 
+
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 0.5.  " take half of the available extra x-space "
 " -> again, toggle size manually to see the difference "
 ```
 
-". now lab1 and lab1 share the extra space equally "  
+
+*   foo  ". now lab1 and lab1 share the extra space equally "  
+
 lab1 layoutSpec proportionalWidth: 0.5.
 
-" . these are valid for boxed morphs  "
+
+*   fooo " . these are valid for boxed morphs  "
 
 ```smalltalk
 lab2 morphWidth . " 487.0 "
 lab2 morphHeight . " 36 "
 ```
 
-". displace the widget from its naturali alignment axis "
+
+*   ". displace the widget from its naturali alignment axis "
 
 ```smalltalk
 lab2 layoutSpec offAxisEdgeWeight: 0.
@@ -130,21 +142,24 @@ lab2 layoutSpec offAxisEdgeWeight: 1.
 lab2 layoutSpec offAxisEdgeWeight: 0.5.
 ```
 
-". change the vertical size of the contained Morphs "
+
+*   ". change the vertical size of the contained Morphs "
 
 ```smalltalk
 lab2 layoutSpec proportionalHeight: 0.8.
 lab1 layoutSpec proportionalHeight: 0.6.
 ```
 
-" . to the image nothing happens ? Well, the image is defined in pixel size so if we increase the size "
+
+*   " . to the image nothing happens ? Well, the image is defined in pixel size so if we increase the size "
 
 ```smalltalk
 im1 layoutSpec proportionalHeight: 0.9.
 im1 borderWidth: 1 :: borderColor: (Color purple).
 ```
 
-" . what will happen to the box? ... we expect it to resize fully in a bix cyan area since this is just the common sense operation. "
+
+*   " . what will happen to the box? ... we expect it to resize fully in a bix cyan area since this is just the common sense operation. "
 
 ```smalltalk
 box1 layoutSpec proportionalHeight: 0.2 .
