@@ -1,8 +1,9 @@
 *   TODO. I'am going to make a video associated to this page tutorial, i think it will be much more wowing than reading what follows.
-*   TODO. Review all the text, bullets etc. some cleaning and rewording is needed. 
 *   So, first of all, **resources** you could use to enrich this text
     *   Read the Cuis **Terse Guide**, at the sections "Layout Morph" and "Layout Spec"
     *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.0 and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also some of **Juan** documents around, but they tend to be terse.
+*   Let's start ! 
+*   Ensure you updated Cuis to Cuis6.0, better safe than sorry. 
 *   make a layout Morph, which is just a container for other morphs
 
 ```smalltalk
@@ -10,21 +11,21 @@ lay1 _ LayoutMorph new.
 lay1 openInHand .
 ```
 
-*   ". change the color "
+*   Change the layout color
 
 ```smalltalk
 lay1 beRow :: borderWidth: 1 :: borderColor: (Color black) .
 lay1 color: (Color gray) .
 ```
 
-*   ". image morph "
+*   Let's add in image morph, which by default contains the Cuis logo.
 
 ```smalltalk
 im1 _ ImageMorph new.
 lay1 addMorph: im1.
 ```
 
-*   ". add a first label "
+*   Add a Label, which is just a text container, this text is not changeable by the user.
 
 ```smalltalk
 lab1 _ LabelMorph new.
@@ -34,7 +35,7 @@ lab1 borderWidth: 1 :: borderColor: (Color black).
 lab1 layoutSpec
 ```
 
-*   ". add a second label "
+*   Let's add a second label
 
 ```smalltalk
 lab2 _ LabelMorph new.
@@ -43,7 +44,7 @@ lay1 addMorph: lab2.
 lab2 borderWidth: 1 :: borderColor: (Color red).
 ```
 
-*   ". add a boxedMorph, which is just a morph with rectangular shape "
+*   Let's add  a **BoxedMorph**, which is just a morph with rectangular shape. This is what you may call a widget in other UI toolking where basically everything has a rectangular border. Well, Cuis is more advanced than that and has gone beyond the year 1990. 
 
 ```smalltalk
 rec1 _ BoxedMorph new.
