@@ -3,7 +3,7 @@
     *   Read the Cuis **Terse Guide**, at the sections "Layout Morph" and "Layout Spec"
     *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.X and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also some of **Juan** documents around, but they tend to be terse.
 *   Let's start !
-*   At the end of this document the is the **whole code in a chunk** to facilitate you the copy and paste to your Workspace.
+*   At the end of this document there is the **whole code in a chunk** to facilitate you the copy and paste to your Workspace.
 *   Ensure you updated Cuis to Cuis6.X, better safe than sorry.
 *   make a layout Morph, which is just a container for other morphs
 
@@ -95,7 +95,7 @@ lay1 axisEdgeWeight: 0.5 .      " in the middle "
 *   **Exercise**. layout and vertical direction (beColumn) and re-run the last 3 lines.
 *   Up to now the submorphs are indifferent to the shape of their container, the LayoutMorph `lay1`. But this is not what you want in general, the most usual case is that you **want widgets to change their size according to the container windows**. To do that we use a **LayoutSpec** which tell the containing Layout how we want the widget to be represented inside it.
 *   **Exercise**. Open the Browser, go to the LayoutSpec class and read the comments.
-*   Let's **peek inside a LayoutSpec** to have an idea of what we can do with it 
+*   Let's **peek inside a LayoutSpec** to have an idea of what we can do with it
 
 ```smalltalk
 lab2 layoutSpec explore .   ". to have an idea of what we can change "
