@@ -157,7 +157,8 @@ box1 layoutSpec proportionalHeight: 0.2 .
 
 ## All the code in one piece
 
-```
+```smalltalk
+". make a layout, i.e.  a container for other Morphs" 
 lay1 _ LayoutMorph new.
 lay1 openInHand .
 lay1 beRow :: borderWidth: 1 :: borderColor: (Color black) .
@@ -165,16 +166,16 @@ lay1 beRow :: borderWidth: 1 :: borderColor: (Color black) .
 ". change the color "
 lay1 color: (Color gray) .
 
-". image morph "
+". make an image morph and add it to the layout "
 im1 _ ImageMorph new.
 lay1 addMorph: im1.
 
-". add a first label "
+". add a first label, and add it to the layout "
 lab1 _ LabelMorph new.
 lab1 contents: 'Example'.
 lay1 addMorph: lab1.
 lab1 borderWidth: 1 :: borderColor: (Color black).
-lab1 layoutSpec
+
 
 ". add a second label "
 lab2 _ LabelMorph new.
@@ -187,7 +188,8 @@ rec1 _ BoxedMorph new.
 lay1 addMorph: rec1.
 rec1 color: (Color cyan).
 rec1 borderWidth: 3 :: borderColor: (Color orange).
-". we choose a bad name .... let's delete the morph "
+
+". we choose a bad name for the variable .... let's delete the morph and make a new one "
 rec1 delete.
 box1 _ BoxedMorph new.
 lay1 addMorph: box1.
@@ -195,7 +197,7 @@ box1 color: (Color cyan).
 box1 borderWidth: 3 :: borderColor: (Color orange).
 
 
-". enlarge the layout, nothing happends to the submorphs, they stay still "
+". with the mouse enlarge the layout morph, nothing happens to the submorphs, they stay still ! "
 
 ". swap the row or column placement of the labels "
 lay1 beColumn .
@@ -205,48 +207,44 @@ lay1 beRow.
   is included "
 lay1 separation: 30.
 
-". attracting side  "
+". align: left,right,center   "
 lay1 axisEdgeWeight: 1.0 .      " left side "
 lay1 axisEdgeWeight: 0.0 .      " right side, the default "
 lay1 axisEdgeWeight: 0.5 .      " in the middle "
 
-"EXRCISE: layout and vertical direction (beColumn) and re-run the last 3 lines
-. some space has been added by previous operation and you should
-rerun all lines from the beginning the get the 'real' result.
-"
+"EXERCISE: Repeat the operation after a beColumn "
 
-". let's expand individual widgets "
+". let's expand individual widgets using LayoutSpec  "
 
-lab2 layoutSpec explore .   ". to have an idea of what we can change "
+". to have an idea of what we can change "
+lab2 layoutSpec explore .   
 
-lab2 layoutSpec proportionalWidth: 1.0.  " take all posibble extra x-space "
-" -> change lay1 size manually to see it "
+ " lab2 takes all posibble extra x-space. TOGGLE layout size to force dimensions recompute  "
+lab2 layoutSpec proportionalWidth: 1.0. 
 
-lab2 layoutSpec proportionalWidth: 0.5.  " take half of the available extra x-space "
-" -> again, toggle size manually to see the difference "
+
+" take half of the available extra x-space "
+lab2 layoutSpec proportionalWidth: 0.5.  
+
 
 ". now lab1 and lab1 share the extra space equally "
 lab1 layoutSpec proportionalWidth: 0.5.
 
-" . these are valid for boxed morphs  "
-lab2 morphWidth . " 487.0 "
-lab2 morphHeight . " 36 "
+" . for a BoxedMorph subclass you can ask for width and height.  "
+lab2 morphWidth .   " 487.0 "
+lab2 morphHeight .  " 36 "
 
 ". displace the widget from its naturali alignment axis "
 lab2 layoutSpec offAxisEdgeWeight: 0.
 lab2 layoutSpec offAxisEdgeWeight: 1.
 lab2 layoutSpec offAxisEdgeWeight: 0.5.
 
+". let's adapt the widget Y-dimension " 
 lab2 layoutSpec proportionalHeight: 0.8.
 lab1 layoutSpec proportionalHeight: 0.6.
 
-" . to the image nothing happens ?
-Well, the image is defined in pixel size so if we increase the size
-"
+" . let's do it to the image morph ... nothing happens ? add a border and see. "
 im1 layoutSpec proportionalHeight: 0.9.
 im1 borderWidth: 1 :: borderColor: (Color purple).
 
-" . what will happen to the box? ... we expect it to resize fully in a bix cyan area
-    since this is just the common sense operation.
-"
 ```
