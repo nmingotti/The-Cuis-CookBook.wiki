@@ -83,8 +83,7 @@ lay1 beRow.
 lay1 separation: 30.
 ```
 
-
-*   ". attracting side  "
+*   Morph placement along the main axis. That is, **center, left align, right align** ... or, some variation of that. There are keywords to specify that but I prefer the numeric values. 1.0 is what you expect by default: left side, or top side. That is our natural way of writing directions, we start writing at the top of the page and we go from left to right. 
 
 ```smalltalk
 lay1 axisEdgeWeight: 1.0 .      " left side "
@@ -92,13 +91,10 @@ lay1 axisEdgeWeight: 0.0 .      " right side, the default "
 lay1 axisEdgeWeight: 0.5 .      " in the middle "
 ```
 
-
-*   "EXRCISE: layout and vertical direction (beColumn) and re-run the last 3 lines  
-. some space has been added by previous operation and you should  
-rerun all lines from the beginning the get the 'real' result.  
-"
-
-
+*   **Exercise**. layout and vertical direction (beColumn) and re-run the last 3 lines.
+*   Up to now the submorphs are indifferent to the shape of their container, the LayoutMorph `lay1`. But this is not what you want in general, the most usual case is that you want widgets to change their size according to the container windows. To do that we use a **LayoutSpec** which tell the containing Layout how we want the widget to be represented inside it.
+*   **Exercise**. Open the Browser, go to the LayoutSpec class and read the comments.   
+     
 *   ". let's expand individual widgets "
 
 ```smalltalk
@@ -112,19 +108,16 @@ lab2 layoutSpec proportionalWidth: 1.0.  " take all posibble extra x-space "
 " -> change lay1 size manually to see it "
 ```
 
-
-*   foo 
+*   foo
 
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 0.5.  " take half of the available extra x-space "
 " -> again, toggle size manually to see the difference "
 ```
 
-
-*   foo  ". now lab1 and lab1 share the extra space equally "  
+*   foo ". now lab1 and lab1 share the extra space equally "
 
 lab1 layoutSpec proportionalWidth: 0.5.
-
 
 *   fooo " . these are valid for boxed morphs  "
 
@@ -132,7 +125,6 @@ lab1 layoutSpec proportionalWidth: 0.5.
 lab2 morphWidth . " 487.0 "
 lab2 morphHeight . " 36 "
 ```
-
 
 *   ". displace the widget from its naturali alignment axis "
 
@@ -142,7 +134,6 @@ lab2 layoutSpec offAxisEdgeWeight: 1.
 lab2 layoutSpec offAxisEdgeWeight: 0.5.
 ```
 
-
 *   ". change the vertical size of the contained Morphs "
 
 ```smalltalk
@@ -150,14 +141,12 @@ lab2 layoutSpec proportionalHeight: 0.8.
 lab1 layoutSpec proportionalHeight: 0.6.
 ```
 
-
 *   " . to the image nothing happens ? Well, the image is defined in pixel size so if we increase the size "
 
 ```smalltalk
 im1 layoutSpec proportionalHeight: 0.9.
 im1 borderWidth: 1 :: borderColor: (Color purple).
 ```
-
 
 *   " . what will happen to the box? ... we expect it to resize fully in a bix cyan area since this is just the common sense operation. "
 
