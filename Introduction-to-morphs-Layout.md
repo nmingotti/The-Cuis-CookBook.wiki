@@ -159,6 +159,15 @@ box1 layoutSpec proportionalHeight: 0.2 .
 ## All the code in one piece
 
 ```smalltalk
+". INTRO ---- make 2 independent simple morphs " 
+lab1 _ LabelMorph new. 
+lab1 contents: 'hello world !' .
+lab1 openInHand . 
+
+lab2 _ LabelMorph new. 
+lab2 contents: '... and something else' .
+lab2 openInHand . 
+
 ". make a layout, i.e.  a container for other Morphs" 
 lay1 _ LayoutMorph new.
 lay1 openInHand .
