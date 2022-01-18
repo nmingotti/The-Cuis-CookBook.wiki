@@ -83,7 +83,7 @@ lay1 beRow.
 lay1 separation: 30.
 ```
 
-*   Morph placement along the main axis. That is, **center, left align, right align** ... or, some variation of that. There are keywords to specify that but I prefer the numeric values. 1.0 is what you expect by default: left side, or top side. That is our natural way of writing directions, we start writing at the top of the page and we go from left to right.
+*   Morph placement along the main axis. That is, **center, left align, right align** ... or, some variation of that. There are keywords to specify that but I prefer the numeric values. 0.0 is what you expect by default: left side, or top side, and 1.0 is the opposite side. That is our natural way of writing directions, we start writing at the top of the page and we go from left to right.
 
 ```smalltalk
 lay1 axisEdgeWeight: 1.0 .      " left side "
