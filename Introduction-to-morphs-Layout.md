@@ -135,22 +135,24 @@ lab2 layoutSpec offAxisEdgeWeight: 1.
 lab2 layoutSpec offAxisEdgeWeight: 0.5.
 ```
 
-*   Change the vertical size of the contained Morphs 
+*   Change the vertical size of the contained Morphs
 
 ```smalltalk
 lab2 layoutSpec proportionalHeight: 0.8.
 lab1 layoutSpec proportionalHeight: 0.6.
 ```
 
-*   ... to the ImageMorph nothing happens, why that ? Well, the image is defined in pixel size so if we increase its size it is not so obvious what the image should do. But the ImageMorph got your intent and you can visualize it adding a border. 
+*   ... to the ImageMorph nothing happens, why that ? Well, the image is defined in pixel size so if we increase its size it is not so obvious what the image should do. But the ImageMorph got your intent and you can visualize it adding a border.
 
 ```smalltalk
 im1 layoutSpec proportionalHeight: 0.9.
 im1 borderWidth: 1 :: borderColor: (Color purple).
 ```
 
-*   What will happen to the box? well,  we expect it to resize fully in a bigger/smaller cyan area since this is just the common sense operation. 
+*   What will happen to the box? well,  we expect it to resize fully in a bigger/smaller cyan area since this is just the common sense operation.
 
 ```smalltalk
 box1 layoutSpec proportionalHeight: 0.2 .
 ```
+
+foobar
