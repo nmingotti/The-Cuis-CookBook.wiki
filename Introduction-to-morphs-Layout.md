@@ -83,7 +83,7 @@ lay1 beRow.
 lay1 separation: 30.
 ```
 
-*   Morph placement along the main axis. That is, **center, left align, right align** ... or, some variation of that. There are keywords to specify that but I prefer the numeric values. 1.0 is what you expect by default: left side, or top side. That is our natural way of writing directions, we start writing at the top of the page and we go from left to right. 
+*   Morph placement along the main axis. That is, **center, left align, right align** ... or, some variation of that. There are keywords to specify that but I prefer the numeric values. 1.0 is what you expect by default: left side, or top side. That is our natural way of writing directions, we start writing at the top of the page and we go from left to right.
 
 ```smalltalk
 lay1 axisEdgeWeight: 1.0 .      " left side "
@@ -92,40 +92,41 @@ lay1 axisEdgeWeight: 0.5 .      " in the middle "
 ```
 
 *   **Exercise**. layout and vertical direction (beColumn) and re-run the last 3 lines.
-*   Up to now the submorphs are indifferent to the shape of their container, the LayoutMorph `lay1`. But this is not what you want in general, the most usual case is that you want widgets to change their size according to the container windows. To do that we use a **LayoutSpec** which tell the containing Layout how we want the widget to be represented inside it.
-*   **Exercise**. Open the Browser, go to the LayoutSpec class and read the comments.   
-     
-*   ". let's expand individual widgets "
+*   Up to now the submorphs are indifferent to the shape of their container, the LayoutMorph `lay1`. But this is not what you want in general, the most usual case is that you **want widgets to change their size according to the container windows**. To do that we use a **LayoutSpec** which tell the containing Layout how we want the widget to be represented inside it.
+*   **Exercise**. Open the Browser, go to the LayoutSpec class and read the comments.
+*   Let's **peek inside a LayoutSpec** to have an idea of what we can do with it **XXXXXTODO. add picture**
 
 ```smalltalk
 lab2 layoutSpec explore .   ". to have an idea of what we can change "
 ```
 
-*   foo
+*   We want lab2 to take all possible available extra x-space. **ATTENTION**. Tweak the layout lay1 dimension manually with the mouse to be sure dimensions get recomputed. 
 
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 1.0.  " take all posibble extra x-space "
-" -> change lay1 size manually to see it "
 ```
 
-*   foo
+*   Now, tell `lab2` to take only half of the available x-space
 
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 0.5.  " take half of the available extra x-space "
 " -> again, toggle size manually to see the difference "
 ```
 
-*   foo ". now lab1 and lab1 share the extra space equally "
+*   Now we want  `lab1` and `lab2` to share equally the extra space available.
 
+```
 lab1 layoutSpec proportionalWidth: 0.5.
+```
 
-*   fooo " . these are valid for boxed morphs  "
+*   We want to **get the with and height of a morph**, this of course makes sense for subclasses of BoxedMorph. See next exercise. 
 
 ```smalltalk
 lab2 morphWidth . " 487.0 "
 lab2 morphHeight . " 36 "
 ```
 
+*   **Exercise**. Open the Browser and go to visit the LabelMorph class. Righ click over it and select **BrowseProtocol**. Now, find the method `morphWidth` and check it is defined because LabelMorph is a subclass of BoxedMorph. 
 *   ". displace the widget from its naturali alignment axis "
 
 ```smalltalk
