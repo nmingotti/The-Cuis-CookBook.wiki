@@ -2,8 +2,8 @@
 *   So, first of all, **resources** you could use to enrich this text
     *   Read the Cuis **Terse Guide**, at the sections "Layout Morph" and "Layout Spec"
     *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.0 and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also some of **Juan** documents around, but they tend to be terse.
-*   Let's start ! 
-*   Ensure you updated Cuis to Cuis6.0, better safe than sorry. 
+*   Let's start !
+*   Ensure you updated Cuis to Cuis6.0, better safe than sorry.
 *   make a layout Morph, which is just a container for other morphs
 
 ```smalltalk
@@ -44,7 +44,7 @@ lay1 addMorph: lab2.
 lab2 borderWidth: 1 :: borderColor: (Color red).
 ```
 
-*   Let's add  a **BoxedMorph**, which is just a morph with rectangular shape. This is what you may call a widget in other UI toolking where basically everything has a rectangular border. Well, Cuis is more advanced than that and has gone beyond the year 1990. 
+*   Let's add  a **BoxedMorph**, which is just a morph with rectangular shape. This is what you may call a widget in other UI toolking where basically everything has a rectangular border. Well, Cuis is more advanced than that and has gone beyond the year 1990.
 
 ```smalltalk
 rec1 _ BoxedMorph new.
@@ -53,13 +53,14 @@ rec1 color: (Color cyan).
 rec1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
-*   ". we choose a bad name .... let's delete the morph "
+*   **Exercise**. Open the Browser and go to check who is the superclass of  LabelMorph
+*    We choose a bad name for the last variable .... let's **delete the morph** 
 
 ```smalltalk
 rec1 delete.
 ```
 
-*   ". and re do it "
+*   ... and re do it 
 
 ```smalltalk
 box1 _ BoxedMorph new.
@@ -68,15 +69,15 @@ box1 color: (Color cyan).
 box1 borderWidth: 3 :: borderColor: (Color orange).
 ```
 
-*   ". enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still "
-*   ". swap the row or column placement of the labels "
+*   enlarge the layout with the mouse ...  nothing happens to the submorphs, they stay still 
+*   swap the **row or column placement** of the submorphs
 
 ```smalltalk
 lay1 beColumn .
 lay1 beRow.
 ```
 
-*   ". set sparation space between the morph, note that space from the borderis included "
+*   Set **separation space between the morphs**, note that it makes space also from the layout border
 
 ```smalltalk
 lay1 separation: 30.
