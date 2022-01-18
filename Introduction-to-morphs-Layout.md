@@ -100,7 +100,7 @@ lay1 axisEdgeWeight: 0.5 .      " in the middle "
 lab2 layoutSpec explore .   ". to have an idea of what we can change "
 ```
 
-*   We want lab2 to take all possible available extra x-space. **ATTENTION**. Tweak the layout lay1 dimension manually with the mouse to be sure dimensions get recomputed. 
+*   We want lab2 to take all possible available extra x-space. **ATTENTION**. Tweak the layout lay1 dimension manually with the mouse to be sure dimensions get recomputed.
 
 ```smalltalk
 lab2 layoutSpec proportionalWidth: 1.0.  " take all posibble extra x-space "
@@ -119,15 +119,15 @@ lab2 layoutSpec proportionalWidth: 0.5.  " take half of the available extra x-sp
 lab1 layoutSpec proportionalWidth: 0.5.
 ```
 
-*   We want to **get the with and height of a morph**, this of course makes sense for subclasses of BoxedMorph. See next exercise. 
+*   We want to **get the with and height of a morph**, this of course makes sense for subclasses of BoxedMorph. See next exercise.
 
 ```smalltalk
 lab2 morphWidth . " 487.0 "
 lab2 morphHeight . " 36 "
 ```
 
-*   **Exercise**. Open the Browser and go to visit the LabelMorph class. Righ click over it and select **BrowseProtocol**. Now, find the method `morphWidth` and check it is defined because LabelMorph is a subclass of BoxedMorph. 
-*   ". displace the widget from its naturali alignment axis "
+*   **Exercise**. Open the Browser and go to visit the LabelMorph class. Righ click over it and select **BrowseProtocol**. Now, find the method `morphWidth` and check it is defined because LabelMorph is a subclass of BoxedMorph.
+*   **Displace the widget from its natural alignment axis** ... this is easier to see than to say.
 
 ```smalltalk
 lab2 layoutSpec offAxisEdgeWeight: 0.
@@ -135,21 +135,21 @@ lab2 layoutSpec offAxisEdgeWeight: 1.
 lab2 layoutSpec offAxisEdgeWeight: 0.5.
 ```
 
-*   ". change the vertical size of the contained Morphs "
+*   Change the vertical size of the contained Morphs 
 
 ```smalltalk
 lab2 layoutSpec proportionalHeight: 0.8.
 lab1 layoutSpec proportionalHeight: 0.6.
 ```
 
-*   " . to the image nothing happens ? Well, the image is defined in pixel size so if we increase the size "
+*   ... to the ImageMorph nothing happens, why that ? Well, the image is defined in pixel size so if we increase its size it is not so obvious what the image should do. But the ImageMorph got your intent and you can visualize it adding a border. 
 
 ```smalltalk
 im1 layoutSpec proportionalHeight: 0.9.
 im1 borderWidth: 1 :: borderColor: (Color purple).
 ```
 
-*   " . what will happen to the box? ... we expect it to resize fully in a bix cyan area since this is just the common sense operation. "
+*   What will happen to the box? well,  we expect it to resize fully in a bigger/smaller cyan area since this is just the common sense operation. 
 
 ```smalltalk
 box1 layoutSpec proportionalHeight: 0.2 .
