@@ -4,8 +4,8 @@
     *   Also, this is a transition moment in Cuis interface, we just came into Cuis 6.X and there is a lot of class renaming going on. So, instead of pointing you to a link which may be old in a few weeks I recommend you to Google "**Ken Dickey** Cuis" or go to see this guy GitHub repositories. I could get started reading his documents. Or, if you feel strong enough, just see the Cuis implementation of itself in the Browser. Again, there is also a **Juan** [document](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/LayoutUsage.md) which is more terse but also more detailed.
 *   Let's start !
 *   At the end of this document there is the **whole code in a chunk** to facilitate you the copy and paste to your Workspace.
-*   Ensure you updated Cuis to Cuis6.X, better safe than sorry.
-*   make a layout Morph, which is just a container for other morphs
+*   Ensure you updated Cuis to **Cuis6**.X, better safe than sorry.
+*   make a **LayoutMorph**, which is just a container for other morphs
 
 ```smalltalk
 lay1 _ LayoutMorph new.
@@ -26,7 +26,7 @@ im1 _ ImageMorph new.
 lay1 addMorph: im1.
 ```
 
-*   Add a Label, which is just a text container, this text is not changeable by the user.
+*   Add a **LabelMorph**, which is just a text container, this text is not changeable by the user.
 
 ```smalltalk
 lab1 _ LabelMorph new.
