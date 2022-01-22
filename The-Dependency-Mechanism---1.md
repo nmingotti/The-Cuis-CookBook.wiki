@@ -53,3 +53,57 @@ objA changed: #foobar.
 *   You will notice that in the transcript there is written "One of my parent changed and toldme "foobar" ! I may do something !"
 *   Aha ! It works. You sent a message `changed:#aParameter` to objA and the message `update:aParameter` was called in objB.
 *   Now we have all the pieces to complete our objective, we just need to glue them together.
+*   Before that, let's **break the connection** between **objA** and **objB** and show that nothing happens anymore.
+
+```smalltalk
+objA removeDependent: objB.
+objA changed: #foobar. 
+objA changed: #foobar. 
+objA changed: #foobar. 
+" ... nothing intereseting appears into the Transcript now"
+```
+
+*   So, here is the new version of the code
+
+```smalltalk
+Object subclass: MyParentNumber
+    instanceVariableNames: 'value'
+
+MyParentNumber >> initialize
+    value := 0 
+    ^ self 
+
+MyParentNumber >> value
+    ^ value 
+    
+MyParentNumber >> value: aNumber
+     value := aNumber.
+     "when i change, i inform my dependents that i did, they will check what changed."
+     self changed: #iChanged. 
+
+Object subclass: MyDependentNumber
+    instanceVariableNames: 'value parent'
+
+MyDependentNumber Class >> newWithParent: anObject
+    ^ super new initializeWithParent: anObject
+
+MyDependentNumber >> initializeWithParent: anObject
+    value := 0.
+    anObject addDependent: self.
+    parent := anObject . 
+    ^ self 
+
+MyDependentNumber >> value
+   ^ value 
+
+MyDependentNumber >> update: aParameter
+    |vPar vMe |
+    ". i don't check the parameter, since I know that i am bound to only one Parent and i know 
+       i can read its state when he tells me that he changed. "
+    vPar := parent value.  
+    vMe := vPar * 2.
+    value := vMe.
+    Transcript show: ('my parent value is:{1} and mine is value:{2}' format: {vPar. vMe} ).  
+```
+
+*   Let's try it out
