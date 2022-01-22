@@ -1,12 +1,34 @@
 *   Smalltalk has a way to keep a relation between objects in the sense that, if **objA** changes then **objB** gets immediately informed about it.
 *   The classic way for an object to keep updated about another object state is the classic **polling**, that is checking every X seconds about its state. But this is very much resource consuming and, if possible, it should be avoided. Smalltalk have more sophisticated way to solve this problem.
-*   The first thing you need to know is that there is a **classic mechanism** to do it but it **Cuis** it has been **obsoleted**. We will look at it in any case, because you can find it in books. 
+*   The first thing you need to know is that there is a **classic mechanism** to do it but it **Cuis** it has been **obsoleted**. We will look at it in any case, because you can find it in books.
 
 ### The Classic Mechanism of Parent and Dependent
 
 *   I red about this mechanism in the two books
-    *    "Smalltalk by Example" by Alec Sharp, see Chapter 19. pg.149.
+    *   "Smalltalk by Example" by Alec Sharp, see Chapter 19. pg.149.
     *   "Smalltalk an introduction to application development with VisualWorks" by Hopkins & Horan, see Chapter 27, pg.287.
 *   We will explain this mechanism with the simplest example possible
     *   There are two objects, **objA** and **objB** which actually contains only just a number in the instance variable `value`.
     *   We want that when **objA** changes its `value` to, say, 10, then **objB** value must become automatically 20.
+    *   So let's define 2 classes and a few methods, very trivial stuff:
+
+```smalltalk
+Object subclass: MyParentNumber
+	instanceVariableNames: 'value'
+	
+MyParentNumber >> initialize
+	value := 0 
+	^ self 
+	
+Object subclass: MyDependentNumber
+	instanceVariableNames: 'value'
+	
+MyDependentNumber >> initialize
+	value := 0 
+	^ self
+
+MyDependentNumber >> update: aParameter
+	|outStr|
+	outStr := 'One of my parent changed and toldme "{1}" ! I may do something !' format: {aParam. }. 
+	Transcript show: outStr . 	 	
+```
