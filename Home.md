@@ -149,6 +149,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 *   \[\[About Random\]\]
 *   \[\[How to invoke the garbage collector\]\]
 *   \[\[Adapt newline characters to Cuis standard\]\]
+*   [The Dependency Mechanism - part 1](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-Dependency-Mechanism---1). 
 
 ## Run external programs
 
@@ -203,7 +204,7 @@ This sections explores ways in which you can have other people, non programmers,
 *   \[\[ Drawing and pictures with the ImageMorph \]\]
 *   \[\[ Application. Convert a color image to black and white \]\]
 *   \[\[ Application. Show contours in an image \]\]
-*   [How to layout the Morphs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction-to-morphs-Layout) . This is the basic step to know prodromic to make your own GUI in Cuis. 
+*   [How to layout the Morphs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction-to-morphs-Layout) . This is the basic step to know prodromic to make your own GUI in Cuis.
 
 # The compiler
 
