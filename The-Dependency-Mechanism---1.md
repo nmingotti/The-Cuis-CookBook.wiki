@@ -1,12 +1,12 @@
 *   Smalltalk has a way to keep a relation between objects in the sense that, if **objA** changes then **objB** gets immediately informed about it.
-*   The classic way for an object to keep updated about another object state is the classic **polling**, that is checking every X milli-seconds about its state. But this is very much resource consuming and, if possible, it should be avoided. Smalltalk has more sophisticated ways to solve this problem.
+*   The classic way for an object to keep updated about another object state is **polling**, that is **objB** checks every X milliseconds the state of **objA**. But this is very much resource consuming and, if possible, it should be avoided. Smalltalk has more sophisticated ways to solve this problem.
 *   The first thing you need to know is that there is a **classic mechanism** to do it but in **Cuis** it has been **obsoleted**. We will look at it in any case, because you can find it in books.
 
 ### The Classic Mechanism of Parent and Dependent
 
-*   I red about this mechanism in the two books
+*   I red about this mechanism in the two books; the content there has to be adapted to run in Cuis but there is still some good interesting contents. 
     *   "Smalltalk by Example" by Alec Sharp, see Chapter 19. pg.149.
-    *   "Smalltalk an introduction to application development with VisualWorks" by Hopkins & Horan, see Chapter 27, pg.287.
+    *   "Smalltalk an introduction to application development with VisualWorks" by Hopkins & Horan, see Chapter 27, pg.287. 
 *   We will explain this mechanism with the simplest example possible
 *   There are two objects, **objA** and **objB** which actually contains only just a number in the instance variable `value`.
 *   We want that when **objA** changes its `value` to, say, 10, then **objB** value must become automatically 20, that is, it must double **objA** value.
@@ -33,14 +33,14 @@ MyDependentNumber >> update: aParameter
     Transcript show: outStr .          
 ```
 
-*   It is all classic except for the `update: aParameter`. That is the method that will be called automatically when **objA** will be updated.
-*   So let's now create objA ,  objB and make objB dependent on objA
+*   It is all classic except for the `update: aParameter`. That is the method that will be called automatically when **objA** will get updated.
+*   So let's now create **objA** ,  **objB** and make **objB** dependent on **objA**
 
 ```smalltalk
 objA _ MyParentNumber new.
 objB _ MyDependentNumber new.  
 
-". this makes the connection "
+". this makes the connection, the dependency relation "
 objA addDependent: objB. 
 ```
 
@@ -50,8 +50,8 @@ objA addDependent: objB.
 objA changed: #foobar.
 ```
 
-*   You will notice that in the transcript there is written "One of my parent changed and toldme "foobar" ! I may do something !"
-*   Aha ! It works. You sent a message `changed:#aParameter` to objA and the message `update:aParameter` was called in objB.
+*   You will notice that in the transcript there is written "One of my parent changed and told me "foobar" ! I may do something !"
+*   Aha ! It works. You sent a message `changed:#aParameter` to **objA** and the message `update:aParameter` was sent to **objB**.
 *   Now we have all the pieces to complete our objective, we just need to glue them together.
 *   Before that, let's **break the connection** between **objA** and **objB** and show that nothing happens anymore.
 
@@ -78,7 +78,8 @@ MyParentNumber >> value
 
 MyParentNumber >> value: aNumber
      value := aNumber.
-     "when i change, i inform my dependents that i did, they will check what changed."
+     "when i change, i inform my dependents that i did, they will check what changed.
+      the value of the parameter #iChanged is insignificant. "
      self changed: #iChanged. 
 
 Object subclass: MyDependentNumber
@@ -120,4 +121,4 @@ objB value.        " => 20"
 ```
 
 *   We see it works and we are very happy with that.
-*   Now the sour part, this mechanism is **deprecated** in **Cuis**. The methods `addDependent:`, `changed`, `update:` ... are defined in **Object**. And if you look at their implementation you will see the mechanism with is used now, called **Observer pattern**.
+*   Now the sour part, this mechanism is **deprecated** in **Cuis**. The methods `addDependent:`, `changed`, `update:` ... are defined in **Object**. And if you look at their implementation you will see the mechanism with is used now, called **Observer pattern**, which we will see in another page.
