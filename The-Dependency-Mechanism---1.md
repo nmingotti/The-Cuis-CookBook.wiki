@@ -75,7 +75,7 @@ MyParentNumber >> initialize
 
 MyParentNumber >> value
     ^ value 
-    
+
 MyParentNumber >> value: aNumber
      value := aNumber.
      "when i change, i inform my dependents that i did, they will check what changed."
@@ -107,3 +107,16 @@ MyDependentNumber >> update: aParameter
 ```
 
 *   Let's try it out
+
+```smalltalk
+objA _ MyParentNumber new.
+objB _ MyDependentNumber newWithParent: objA. 
+
+objA value.   "=> 0"
+objB value .  "=> 0"
+
+objA value: 10.  
+objB value.        " => 20"
+```
+
+*   asdf
