@@ -89,8 +89,8 @@ MyDependentNumber Class >> newWithParent: anObject
 
 MyDependentNumber >> initializeWithParent: anObject
     value := 0.
-    anObject addDependent: self.
     parent := anObject . 
+    parent addDependent: self.
     ^ self 
 
 MyDependentNumber >> value
@@ -119,4 +119,5 @@ objA value: 10.
 objB value.        " => 20"
 ```
 
-*   asdf
+*   We see it works and we are very happy with that.
+*   Now the sour part, this mechanism is **deprecated** in **Cuis**. The methods `addDependent:`, `changed`, `update:` ... are defined in **Object**. And if you look at their implementation you will see the mechanism with is used now, called **Observer pattern**.
