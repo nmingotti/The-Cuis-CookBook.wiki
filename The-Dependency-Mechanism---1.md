@@ -1,6 +1,6 @@
 *   Smalltalk has a way to keep a relation between objects in the sense that, if **objA** changes then **objB** gets immediately informed about it.
-*   The classic way for an object to keep updated about another object state is the classic **polling**, that is checking every X seconds about its state. But this is very much resource consuming and, if possible, it should be avoided. Smalltalk have more sophisticated way to solve this problem.
-*   The first thing you need to know is that there is a **classic mechanism** to do it but it **Cuis** it has been **obsoleted**. We will look at it in any case, because you can find it in books.
+*   The classic way for an object to keep updated about another object state is the classic **polling**, that is checking every X milli-seconds about its state. But this is very much resource consuming and, if possible, it should be avoided. Smalltalk has more sophisticated ways to solve this problem.
+*   The first thing you need to know is that there is a **classic mechanism** to do it but in **Cuis** it has been **obsoleted**. We will look at it in any case, because you can find it in books.
 
 ### The Classic Mechanism of Parent and Dependent
 
@@ -8,9 +8,9 @@
     *   "Smalltalk by Example" by Alec Sharp, see Chapter 19. pg.149.
     *   "Smalltalk an introduction to application development with VisualWorks" by Hopkins & Horan, see Chapter 27, pg.287.
 *   We will explain this mechanism with the simplest example possible
-    *   There are two objects, **objA** and **objB** which actually contains only just a number in the instance variable `value`.
-    *   We want that when **objA** changes its `value` to, say, 10, then **objB** value must become automatically 20.
-    *   So let's define 2 classes and a few methods, very trivial stuff:
+*   There are two objects, **objA** and **objB** which actually contains only just a number in the instance variable `value`.
+*   We want that when **objA** changes its `value` to, say, 10, then **objB** value must become automatically 20, that is, it must double **objA** value.
+*   So let's define 2 classes and a few methods, very simple stuff:
 
 ```smalltalk
 Object subclass: MyParentNumber
@@ -33,12 +33,23 @@ MyDependentNumber >> update: aParameter
     Transcript show: outStr .          
 ```
 
-*   It is all classic stuff except for the `update: aParameter`. That is the method that will be called automatically when **objA** will be updated.
-*   So let's now create objA ,  objB and make objB dependent on objA 
+*   It is all classic except for the `update: aParameter`. That is the method that will be called automatically when **objA** will be updated.
+*   So let's now create objA ,  objB and make objB dependent on objA
 
 ```smalltalk
 objA _ MyParentNumber new.
 objB _ MyDependentNumber new.  
 
+". this makes the connection "
 objA addDependent: objB. 
 ```
+
+*   Now, open your Transcript and run this
+
+```smalltalk
+objA changed: #foobar.
+```
+
+*   You will notice that in the transcript there is written "One of my parent changed and toldme "foobar" ! I may do something !"
+*   Aha ! It works. You sent a message `changed:#aParameter` to objA and the message `update:aParameter` was called in objB.
+*   Now we have all the pieces to complete our objective, we just need to glue them together.
