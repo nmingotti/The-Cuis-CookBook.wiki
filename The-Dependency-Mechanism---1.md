@@ -14,21 +14,31 @@
 
 ```smalltalk
 Object subclass: MyParentNumber
-	instanceVariableNames: 'value'
-	
+    instanceVariableNames: 'value'
+
 MyParentNumber >> initialize
-	value := 0 
-	^ self 
-	
+    value := 0 
+    ^ self 
+
 Object subclass: MyDependentNumber
-	instanceVariableNames: 'value'
-	
+    instanceVariableNames: 'value'
+
 MyDependentNumber >> initialize
-	value := 0 
-	^ self
+    value := 0 
+    ^ self
 
 MyDependentNumber >> update: aParameter
-	|outStr|
-	outStr := 'One of my parent changed and toldme "{1}" ! I may do something !' format: {aParam. }. 
-	Transcript show: outStr . 	 	
+    |outStr|
+    outStr := 'One of my parent changed and toldme "{1}" ! I may do something !' format: {aParam. }. 
+    Transcript show: outStr .          
+```
+
+*   It is all classic stuff except for the `update: aParameter`. That is the method that will be called automatically when **objA** will be updated.
+*   So let's now create objA ,  objB and make objB dependent on objA 
+
+```smalltalk
+objA _ MyParentNumber new.
+objB _ MyDependentNumber new.  
+
+objA addDependent: objB. 
 ```
