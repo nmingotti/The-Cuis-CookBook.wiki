@@ -7,3 +7,42 @@
 *   Observe that the parameter `#changed` is used explicitly in Cuis to build Parent-Dependent pattern, better not to use it if not for that.
 *   In Cuis6 Model is substituted by **ActiveModel**, if you look into the implementation of the Parent-Dependent pattern you will see that those dependencies go by default stored in class variable **ActionMaps** of **ActiveModel** . This instead of using class variable **DependentsFields** of class **Object**, as done in the classic implementation in VisualWorks and Squeak.
 *   **Exercise**. Use `ActiveModel actionMaps` to explore the **ActionMaps** class variable content.
+*   Implementation of two simple objects **objA** and **objB** where **objB** is observer for **objA**. We want to keep the dependency mechanism localized so **objA** will be subclass of **ActiveModel**. When objA changes we want objB to receive the message `update`. 
+
+```smalltalk
+ActiveModel subclass: #MyActiveNumber
+	instanceVariableNames: 'value'
+
+MyActiveNumber >> initialize
+	value := 0. 
+	^ self 
+
+MyActiveNumber >> value 
+        ^ value 
+
+MyActiveNumber >> value: aNumber        
+        value := aNumber
+        self triggerEvent: #iChanged 
+
+Object subclass: #MyObserverNumber
+	instanceVariableNames: 'value model'  
+	
+MyObserverNumber class >> newWithModel: anObject
+	^ super new initializeWithModel: anObject
+
+MyObserverNumber >> initializeWithModel: anObject
+	value := 0.
+	model := anObject . 
+	model when: #iChanged send: #update  to: self .  
+	^ self 	
+	
+MyObserverNumber update
+	|vPar vMe |
+	 vPar _ model value. 
+	 vMe _ vPar * 2.
+	 value _ vMe.
+	 Transcript show: ('my MODEL value is:{1} and mine is value:{2}' format: {vPar. vMe} ). 
+	 
+MyObserverNumber value
+         ^ value 	  	     	        	        	
+```
