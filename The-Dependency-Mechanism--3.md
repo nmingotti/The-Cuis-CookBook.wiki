@@ -46,3 +46,19 @@ MyObserverNumber update
 MyObserverNumber value
          ^ value                                            
 ```
+
+*   Then try everything works with a little interaction from the Workspace
+
+```smalltalk
+objA := MyActiveNumber new. 
+objB := MyObserverNumber newWithModel: objA. 
+
+objA value .  "=> 0"
+objB value.   "=> 0"
+
+objA value: 10.  
+
+objB value. "=> 20" 
+```
+
+*   **Exercise**. explore **objA** and convince your self it contains the map toward object **objB**.
