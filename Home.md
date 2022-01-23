@@ -60,6 +60,7 @@ Here are all the things that are totally unknown for anybody who never programme
 *   \[\[Create automatically all accessor for your new Class\]\]
 *   \[\[Change the way an Object is printed\]\]
 *   \[\[Find all objects referencing anObject\]\]
+*   [Make your own object initialization](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Make-your-own-object-initalization). All you need to know about `new`, `basicNew`, `initialize` etc.
 *   \[\[How to dump and restore an Object\]\] -- STARTED
 *   \[\[How to manage a Class who should have only one instance\]\]
 *   \[\[Discover in what package a Class lives\]\]
