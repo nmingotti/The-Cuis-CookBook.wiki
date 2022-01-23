@@ -7,7 +7,7 @@
 *   Observe that the parameter `#changed` is used explicitly in Cuis to build Parent-Dependent pattern, better not to use it if not for that.
 *   In Cuis6 Model is substituted by **ActiveModel**, if you look into the implementation of the Parent-Dependent pattern you will see that those dependencies go by default stored in class variable **ActionMaps** of **ActiveModel** . This instead of using class variable **DependentsFields** of class **Object**, as done in the classic implementation in VisualWorks and Squeak.
 *   **Exercise**. Use `ActiveModel actionMaps` to explore the **ActionMaps** class variable content.
-*   Implementation of two simple objects **objA** and **objB** where **objB** is observer for **objA**. We want to keep the dependency mechanism localized so **objA** will be subclass of **ActiveModel**. When objA changes we want objB to receive the message `update`.
+*   Implementation of two simple objects **objA** and **objB** where **objB** is observer for **objA**. We want to keep the dependency mechanism localized so **objA** will be subclass of **ActiveModel**. When objA changes we want objB to receive the message `update`. You can get the fileout here: [MyActiveNumber.st](https://github.com/nmingotti/The-Cuis-CookBook/blob/main/code/MyActiveNumber.st) and [MyObserverNumber.st](https://github.com/nmingotti/The-Cuis-CookBook/blob/main/code/MyObserverNumber.st) .
 
 ```smalltalk
 ActiveModel subclass: #MyActiveNumber
