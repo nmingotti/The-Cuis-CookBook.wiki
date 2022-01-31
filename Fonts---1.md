@@ -52,3 +52,6 @@ l1 font: (FontFamily familyName: 'DejaVu Bitmap' pointSize: 17).
 ### With VectorGraphics
 
 *   If you install **VectorGraphics** the number of fonts you have available grows a lot
+*   a
+*   b
+*   c
