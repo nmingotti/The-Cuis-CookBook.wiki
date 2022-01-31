@@ -20,14 +20,14 @@ l1 font.                 "=> a StrikeFont(DejaVu Bitmap 22 34) "
 l1 changeFont .
 ```
 
-*   Get a list of font family available to you.
+*   Get a list of font families available to you.
 
 ```smalltalk
 FontFamily availableFamilies .        "=> a Dictionary('DejaVu Bitmap'->a StrikeFontFamily ) "
 ```
 
-*   As you see, by default you have not much choice. Things improve radically if you can use VectorGraphics
-*   Get a list of available font size you can use in a given family
+*   As you see, by default you have not much choice, there is only one family. Things improve radically if you can use VectorGraphics
+*   Get a list of available font sizes you can use in a given family
 
 ```smalltalk
 (FontFamily familyNamed: 'DejaVu Bitmap') pointSizes.      "=>  #(5 6 7 8 9 10 11 12 14 17 22) "
@@ -39,7 +39,7 @@ FontFamily availableFamilies .        "=> a Dictionary('DejaVu Bitmap'->a Strike
 f1 _ FontFamily familyName: 'DejaVu Bitmap' pointSize: 22.
 ```
 
-*   Give a specific font to your LabelMorph 
+*   Give a specific font to your LabelMorph
 
 ```smalltalk
 l1 font: (FontFamily familyName: 'DejaVu Bitmap' pointSize: 17).
