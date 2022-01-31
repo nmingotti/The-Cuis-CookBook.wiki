@@ -12,7 +12,7 @@ l1 font.                 "=> a StrikeFont(DejaVu Bitmap 22 34) "
 l1 changeFont .
 ```
 
-*   Get a list of available font for a given family 
+*   Get a list of available font for a given family
 
 ```smalltalk
 FontFamily familyNamed: 'DejaVu Bitmap'.
@@ -23,6 +23,13 @@ FontFamily familyNamed: 'DejaVu Bitmap'.
 ```smalltalk
 f1 _ FontFamily familyName: 'DejaVu Bitmap' pointSize: 22.
 ```
+
+*   a
+*   b
+*   c
+*   d
+*   e
+*   f
 
 ### With VectorGraphics
 
