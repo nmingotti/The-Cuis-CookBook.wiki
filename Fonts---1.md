@@ -6,14 +6,23 @@ l1 openInHand .
 l1 font.                 "=> a StrikeFont(DejaVu Bitmap 22 34) "
 ```
 
-*   Change the font interactively on a GUI with: 
+*   Change the font interactively on a GUI with:
 
 ```smalltalk
 l1 changeFont .
 ```
 
-*   Get a list of available fonts 
+*   Get a list of available font for a given family 
+
+```smalltalk
+FontFamily familyNamed: 'DejaVu Bitmap'.
+```
+
 *   Get a specific font by name and size
+
+```smalltalk
+f1 _ FontFamily familyName: 'DejaVu Bitmap' pointSize: 22.
+```
 
 ### With VectorGraphics
 
