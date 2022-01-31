@@ -12,10 +12,17 @@ l1 font.                 "=> a StrikeFont(DejaVu Bitmap 22 34) "
 l1 changeFont .
 ```
 
-*   Get a list of available font for a given family
+*   Get a list of font family available to you. 
 
 ```smalltalk
-FontFamily familyNamed: 'DejaVu Bitmap'.
+FontFamily availableFamilies .        "=> a Dictionary('DejaVu Bitmap'->a StrikeFontFamily ) "
+```
+
+*   As you see, by default you have not much choice. Things improve radically if you can use VectorGraphics  
+*   Get a list of available font size you can use in a given family
+
+```smalltalk
+(FontFamily familyNamed: 'DejaVu Bitmap') pointSizes.      "=>  #(5 6 7 8 9 10 11 12 14 17 22) "
 ```
 
 *   Get a specific font by name and size
