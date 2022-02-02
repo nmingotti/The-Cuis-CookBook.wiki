@@ -1,16 +1,16 @@
 *   Since then end of 2021 Cuis has its own **web site**: [www.cuis-smalltalk.org](www.cuis-smalltalk.org) . Keep an eye on that.
 
-This is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
+What follow is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
 
 **ATTENTION**. A lot of books listed below are **available for free** [here](http://stephane.ducasse.free.fr/FreeBooks.html), a collection made by _Stephane Ducasse_ (the founder of Pharo).  I prefer to buy the printed copy anyway but having the possibility of reading the pdf in the iPad at night or before buying the printed copy is a great thing. I big _merci_ to Stephan, there is a donate button on the page. 
 
-*   **Learn Smalltalk with ProfStef**. You can do it online now [here](https://amber-lang.net/learn.html), when I did it was a sequence of instruction to run into a Pharo Workspace.
+*   **Learn Smalltalk with ProfStef**. You can do it online now [here](https://amber-lang.net/learn.html), when I red it was a sequence of instruction to run into a Pharo Workspace.
 *   **Squeak by Example**. Squeak is a father of all open source Smalltalk. Download the most recent release.
-*   **Squeak open personal computing and multimedia**, by _Guzdial_ & _Rose_. Two books, really outdated but good to have an idea of what you can do (and you could do in early 2000 with Smalltalk)
-*   [StackOverflow](https://stackoverflow.com/search?q=smalltalk). There I got some questions answered when I was at the very beginning.
-*   The [Squeak Swiki](https://wiki.squeak.org/squeak). This is kind of _MediaWiki_ for _Squeak_. You can find a lot of useful information there. But beware, some of it is outdated. Put more value on the concepts and explanations than on the code snippets.
-*   The Squeak mailing list.
-*   The Cuis-Smalltalk mailing list.
+*   **Squeak open personal computing and multimedia**, by _Guzdial_ & _Rose_. Two books, really outdated but good to have an idea of what you can do (and you could do in early 2000 with Smalltalk). 
+*   [StackOverflow](https://stackoverflow.com/search?q=smalltalk). There I got some questions answered when I was at the very beginning. A special thank you here goes to _Leandro Caniglia_ who was willing to give me the very first directions when I was just trying to copy and past code chunks (wrong attitude for Smalltalk).
+*   The [Squeak Swiki](https://wiki.squeak.org/squeak). This is kind of _MediaWiki_ for _Squeak_. You can find a lot of useful information there. But beware, some of it is outdated. Put more value on the concepts and explanations than on the code snippets. 
+*   The **Squeak mailing list**. This is a developer list, but you may find somebody who is willing to assist you moving the first steps, in my case it was _Hannes Hirzel_. 
+*   The **Cuis-Smalltalk mailing list**. This is a developer list but again, somebody may have time to assist you moving the first steps. In my case these people were mostly: _Juan Vuletich_ (the founder of Cuis), _Gerald Klix_, _Dave T. Lewis_, _Ken Dickey_.
 *   [The Cuis Book](https://github.com/Cuis-Smalltalk/TheCuisBook). it is probably the first place to start from if you are a beginner in Smalltalk.
 *   [Learning Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis). A lot of useful things.
 *   **Cuis Documentation directory**, see [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/tree/master/Documentation).
