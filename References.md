@@ -1,11 +1,13 @@
+*   Since then end of 2021 Cuis has its own **web site**: [www.cuis-smalltalk.org](www.cuis-smalltalk.org) . Keep an eye on that.
+
 This is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
 
-**ATTENTION**. A lot of books listed below are **available for free** [here](http://stephane.ducasse.free.fr/FreeBooks.html), a collection made by _Stephane Duasse_ (the founder of Pharo).  I prefer to buy the printed copy anyway but having the possibility of reading the pdf in the iPad at night or before buying the printed copy is a great thing. I big _merci_ to Stephan, there is a donate button on the page. 
+**ATTENTION**. A lot of books listed below are **available for free** [here](http://stephane.ducasse.free.fr/FreeBooks.html), a collection made by _Stephane Ducasse_ (the founder of Pharo).  I prefer to buy the printed copy anyway but having the possibility of reading the pdf in the iPad at night or before buying the printed copy is a great thing. I big _merci_ to Stephan, there is a donate button on the page. 
 
 *   **Learn Smalltalk with ProfStef**. You can do it online now [here](https://amber-lang.net/learn.html), when I did it was a sequence of instruction to run into a Pharo Workspace.
 *   **Squeak by Example**. Squeak is a father of all open source Smalltalk. Download the most recent release.
 *   **Squeak open personal computing and multimedia**, by _Guzdial_ & _Rose_. Two books, really outdated but good to have an idea of what you can do (and you could do in early 2000 with Smalltalk)
-*   [StackOverflow](https://stackoverflow.com/search?q=smalltalk). There I got some questions answered when I was at the very beginning. 
+*   [StackOverflow](https://stackoverflow.com/search?q=smalltalk). There I got some questions answered when I was at the very beginning.
 *   The [Squeak Swiki](https://wiki.squeak.org/squeak). This is kind of _MediaWiki_ for _Squeak_. You can find a lot of useful information there. But beware, some of it is outdated. Put more value on the concepts and explanations than on the code snippets.
 *   The Squeak mailing list.
 *   The Cuis-Smalltalk mailing list.
