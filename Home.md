@@ -134,6 +134,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 
 *   \[\[Smalltalk processes are not Unix processes\]\]
 *   \[\[See the list of running processes\]\]
+*   [Processes 101](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Processes-101). Shows how to create a process, name it, start it, stop it and destroy it. 
 *   \[\[Run a new process\]\]
 *   \[\[Kill a process\]\]
 
@@ -210,7 +211,7 @@ This sections explores ways in which you can have other people, non programmers,
 *   \[\[ Application. Show contours in an image \]\]
 *   [How to layout the Morphs](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Introduction-to-morphs-Layout) . This is the basic step to know prodromic to make your own GUI in Cuis.
 *   [Fonts - 1](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Fonts---1). First interactions with Fonts
-*   [Basic events handling in Morphic](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Basic-event-handling-in-Morphic) . Here we see how to do something when a mouse button or a key on the keyboard get pressed.   
+*   [Basic events handling in Morphic](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Basic-event-handling-in-Morphic) . Here we see how to do something when a mouse button or a key on the keyboard get pressed.
 
 # The compiler
 
