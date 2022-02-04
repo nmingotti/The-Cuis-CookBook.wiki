@@ -1,6 +1,6 @@
-*   The best way to understand how this work it to make a new Morphic object, let's call it an **ActiveBoxMorph**. It will be simple a rectangle, but when you click on it or press a keybord key and it has focus something happens.
+*   The best way to understand how this works it to make a new Morphic object, let's call it an **ActiveBoxMorph**. It will be simple a rectangle, but when you click on it or press a keybord key and it has focus something happens.
 *   So, first, go to the Browser, into your test package, make the new class **ActiveBoxMorph**, which is a subclass of **BoxedMorph**.
-*   XXX put code 
+*   XXX put code
 *   Make and instance of ActiveBox, we are going to **develop interactively**, Notice here this is not the classic way you write a computer program!
 
 ```smalltalk
@@ -13,10 +13,19 @@ ab openInHand.
 
 ```smalltalk
 ActiveBoxMorph >> handlesMouseDown: aMouseEvent
-^ true
+   ^ true
 ```
 
-*   h
-*   i
-*   l
+*   (CHECK IF NOW OR LATER) Try to click and drang around **ab1**, you will notice you can't! Why that? Well, you told Cuis that for objects of class .... (CHECK) 
+*   Now we are going to tell Cuis that when a click happens on an object of class ActiveBoxMorph we want to print in the **Transcript**  'Hey, an ActiveBoxMorph was clicked !' . We do that by defining the method mouseButton1Down:localPosition:
+
+```smalltalk
+ActiveBoxMorph >> mouseButton1Down: aMouseEvent localPosition: localEventPosition
+   Transcript log: 'Hey, an ActiveBoxMorph was clicked !'.
+```
+
+*   Open a Transcript window, and try to click ab1, you will see the message in the transcript. 
+*   a
+*   a
+*   z
 *   m
