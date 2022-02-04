@@ -150,6 +150,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 *   \[\[About Random\]\]
 *   \[\[How to invoke the garbage collector\]\]
 *   \[\[Adapt newline characters to Cuis standard\]\]
+*   [Where to get information about the hardware](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Get-information-about-the-hardware) . Screen size, free memory, cpu speed ...  
 *   [The Dependency Mechanism - part 1](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-Dependency-Mechanism---1). Here we talk about the Smalltalk classic **Parent** - **Dependent** model.
 *   [The Dependency Mechanism - part 2](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-Dependency-Mechanism--2). Here we explain the why of a **Model** class.
 *   [The Dependency Mechanism - part 3.](https://github.com/nmingotti/The-Cuis-CookBook/wiki/The-Dependency-Mechanism--3) Here we talk about the **Observer Pattern**. (preferred current method in Cuis)
