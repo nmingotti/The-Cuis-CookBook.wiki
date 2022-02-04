@@ -1,5 +1,8 @@
-*   **Objective-1**. We want something to happen when we click a Morph.
-*   **ATTENTION**. This example was prepared in Cuis6.0, there were important changes in Morhics from Cuis5.0 to Cuis6.0. E.g. many class names were changed.
+**ATTENTION**. This example was prepared in Cuis6.0, there were important changes in Morphic from Cuis5.0 to Cuis6.0. E.g. many class names were changed.
+
+### Part 1 - Manage a mouse click event 
+
+*   **Objective**. We want something to happen when we click a Morph.
 *   The best way to understand how this works it to make a new Morphic object, let's call it an **ActiveBoxMorph**. It will be simple a rectangle, but when you click on it or press a keybord key and it has focus something happens.
 *   So, first, go to the Browser, into your test package, make the new class **ActiveBoxMorph**, which is a subclass of **BoxedMorph**.
 *   XXX put code
@@ -27,7 +30,18 @@ ActiveBoxMorph >> mouseButton1Down: aMouseEvent localPosition: localEventPositio
 ```
 
 *   Open a Transcript window, and try to click ab1, you will see the message in the transcript.
-*   a
-*   a
+*   **Exercise**. When the Morph is clicked we want it change color to say purple.
+*   **Exercise**. When the Morph is clicked we want it to self destroy.
+*   **Exercise**. Give this Morph a nice name, from the Workspace, after you create it. Then we want that when the ActiveBoxMorph is click it prints its name in the Transcript. So we know not only that an ActiveBoxMorph as been clicked, but also which one. 
 *   z
 *   m
+
+### Part 2 -  Manage a keyboard event 
+
+*   a
+*   b
+*   c
+*   d
+*   e
+*   f
+*   g
