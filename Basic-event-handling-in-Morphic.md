@@ -1,3 +1,5 @@
+*   **Objective-1**. We want something to happen when we click a Morph.
+*   **ATTENTION**. This example was prepared in Cuis6.0, there were important changes in Morhics from Cuis5.0 to Cuis6.0. E.g. many class names were changed.
 *   The best way to understand how this works it to make a new Morphic object, let's call it an **ActiveBoxMorph**. It will be simple a rectangle, but when you click on it or press a keybord key and it has focus something happens.
 *   So, first, go to the Browser, into your test package, make the new class **ActiveBoxMorph**, which is a subclass of **BoxedMorph**.
 *   XXX put code
@@ -16,7 +18,7 @@ ActiveBoxMorph >> handlesMouseDown: aMouseEvent
    ^ true
 ```
 
-*   (CHECK IF NOW OR LATER) Try to click and drang around **ab1**, you will notice you can't! Why that? Well, you told Cuis that for objects of class .... (CHECK) 
+*   (CHECK IF NOW OR LATER) Try to click and drang around **ab1**, you will notice you can't! Why that? Well, you told Cuis that for objects of class .... (CHECK)
 *   Now we are going to tell Cuis that when a click happens on an object of class ActiveBoxMorph we want to print in the **Transcript**  'Hey, an ActiveBoxMorph was clicked !' . We do that by defining the method mouseButton1Down:localPosition:
 
 ```smalltalk
@@ -24,7 +26,7 @@ ActiveBoxMorph >> mouseButton1Down: aMouseEvent localPosition: localEventPositio
    Transcript log: 'Hey, an ActiveBoxMorph was clicked !'.
 ```
 
-*   Open a Transcript window, and try to click ab1, you will see the message in the transcript. 
+*   Open a Transcript window, and try to click ab1, you will see the message in the transcript.
 *   a
 *   a
 *   z
