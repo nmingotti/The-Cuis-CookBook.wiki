@@ -1,3 +1,4 @@
+*   Here we see how to **create**, **name**, **prioritize**, **suspend**, **resume** and **terminate** a process. 
 *   Open a **Transcript** window and a the **ProcessBrowser** ( for example clicking `World -> Open -> Process Browser` ) keep them open and run what's next.
 *   We **create a process** that every second prints in the Transcript window a text line and random number after it, like this:
 
