@@ -49,4 +49,4 @@ pr1 terminate.
 ```
 
 *   Observe that after this you can't see the process in ProcessBrowser.
-*   **Exercise**. The 'bomb', a process that will make you loose control of Cuis. Be sure you save all what is important and try this.
+*   **Exercise**. The 'bomb', a process that will make you loose control of Cuis. Be sure you have nothing to loose in your running Cuis. Redefine **pr1** without the 1 second delay. Make pr1 of priority 30, then run it. You will see line+numbers getting printed  quite fast in the Transcript but still, you have control of the user interface. Suspend pr1, give it priority 50, higher than the UI, resume it ... bam ! You are almost fried now. You may be able to recover pressing `Alt+.` .
