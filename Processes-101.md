@@ -29,7 +29,7 @@ XXX
 pr1 isSuspended .       "=> true "
 ```
 
-*   let's **start the process** sending it the `resume` message. 
+*   let's **start the process** sending it the `resume` message.
 
 ```
 pr1 resume. 
@@ -44,7 +44,7 @@ pr1 resume.
 
 *   When you are sick of the thing and you want to get rid of the process, **just kill it** with:
 
-```
+```smalltalk
 pr1 terminate. 
 ```
 
