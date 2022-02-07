@@ -1,4 +1,4 @@
-**SUPER GOTCHA**. **PipeableOSProcess** is extremely handy, but also, extremely dangerous. Remember to close the pipes after using it, as shown in the examples below, or sooner or later your program will crash. Keep checked your open pipes with \`lsof | grep squeak | grep pipe  \`.
+**SUPER GOTCHA**. **PipeableOSProcess** is extremely handy, but also, extremely dangerous. Remember to close the pipes after using it, as shown in the examples below, or sooner or later your program will crash. Keep checked your open pipes with `$> sudo lsof | grep squeak | grep pipe`.
 
 ```smalltalk
 Feature require: 'CommandShell'.
