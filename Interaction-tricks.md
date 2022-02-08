@@ -1,4 +1,4 @@
-*   **stop the editor to complain about unused variables**. Sometimes you want to keep a variable in a method even if it is not that useful, maybe just because it make a nice code templates for reuse. To trick the editor into thinking the variable is useful you can write a line with `{myVar1. myVar2}` , that solves it. _This trick was reported by Juan in a mail of 08-Fev-2022._
+*   **stop the editor to complain about unused variables**. Sometimes you want to keep a variable in a method even if it is not that useful, maybe just because it make a nice code templates for reuse. To trick the editor into thinking the variable is useful you can write a line with `{myVar1. myVar2}` , that solves it. _This trick was reported by Juan in a mail of 08-Feb-2022._
 *   **window killer**. If you press **Ctrl-w** the current windows gets closed.
     *   This does not work on all Morphs, for example it does not work in **Transcript**.
     *   I find it especially useful to close the **Debugger** when I am trying code in the **Workspace**.
