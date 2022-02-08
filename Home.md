@@ -136,7 +136,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 *   \[\[Quick exception handling\]\], equivalent of Python `try ... except`
 *   \[\[Assertions\]\]
 *   \[\[Errors, raise and catch signals\]\]
-*   a
+*   Case-study-1. **TODO**. When the debugger pops up send me an email
 *   b
 
 ## Processes
