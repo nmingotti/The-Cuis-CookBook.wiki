@@ -51,7 +51,7 @@ Here are all the things that are totally unknown for anybody who never programme
 *   [My project needs to add a method to somebody else Class, how do I do it ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/My-project-needs-to-add-a-method-to-somebody-else-Class%2C-how-do-I-do-it-%3F)
 *   [How to use Class variables](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-to-use-Class-variables). STARTED
 *   [Learn how to use the Transcript](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Learn-how-to-use-the-Transcript) . This is really important, better you take a peek.
-*   [Interaction tricks](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Interaction-tricks) . Those little keyboard/mouse shortcut you may find useful.
+*   [Tips & tricks](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Interaction-tricks) . Those little keyboard/mouse shortcut or little code snippet that may improve your programmer life.
 *   [Traps and pitfalls for polyglot developers](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Traps-and-pitfalls-for-polyglot-developers) . If you know more programming languages this page is for you.
 *   ["It didn't understand" can't happen](https://github.com/nmingotti/The-Cuis-CookBook/wiki/it-didn-t-understand-can-t-happen). The end of most your uncertainty.
 
@@ -134,7 +134,7 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 
 *   \[\[Smalltalk processes are not Unix processes\]\]
 *   \[\[See the list of running processes\]\]
-*   [Processes 101](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Processes-101). Shows how to create a process, name it, start it, stop it and destroy it. 
+*   [Processes 101](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Processes-101). Shows how to create a process, name it, start it, stop it and destroy it.
 *   \[\[Run a new process\]\]
 *   \[\[Kill a process\]\]
 
