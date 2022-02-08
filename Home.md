@@ -130,6 +130,15 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 *   \[\[Get the directory where a Class (its Package) is stored\]\]
 *   \[\[Where is the image file? Where is the VM?\]\]
 
+## Error Handling and the Debugger
+
+*   [Call the debugger from a code location](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Call-the-debugger-from-a-code-location)
+*   \[\[Quick exception handling\]\], equivalent of Python `try ... except`
+*   \[\[Assertions\]\]
+*   \[\[Errors, raise and catch signals\]\]
+*   a
+*   b
+
 ## Processes
 
 *   \[\[Smalltalk processes are not Unix processes\]\]
@@ -140,10 +149,6 @@ part of a _Juan_ mail to mailing list: "... The essential idea you need to be aw
 
 ## Uncategorized useful features
 
-*   [Call the debugger from a code location](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Call-the-debugger-from-a-code-location)
-*   \[\[Quick exception handling\]\], equivalent of Python `try ... except`
-*   \[\[Assertions\]\]
-*   \[\[Errors, raise and catch signals\]\]
 *   \[\[Run a method every 2 hours or every day at 15:00\]\], equivalent to Unix cron
 *   \[\[Zip and unZip files and directories\]\] --- TODO, miss zipping
 *   \[\[Convert a file to/from Base64\]\]
