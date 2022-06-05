@@ -184,7 +184,7 @@ You can perform this kind of operations with the module `OSProcess` included in 
 
 ## Databases
 
-*   \[\[Talk to PostgreSQL\]\]
+*   Talk to **PostgreSQL**. See the [PostgreSQL](https://github.com/nmingotti/Cuis-Smalltalk-PostgreSQL) package, it has documentation. 
 *   \[\[Talk to MongoDB\]\]
 *   \[\[Talk to SQlite\]\]
 
