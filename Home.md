@@ -223,10 +223,13 @@ This sections explores ways in which you can have other people, non programmers,
 *   [Fonts - 1](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Fonts---1). First interactions with Fonts
 *   [Basic events handling in Morphic](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Basic-event-handling-in-Morphic) . Here we see how to do something when a mouse button or a key on the keyboard get pressed.
 
-# The compiler
+# Introspection and The compiler
 
 This notes are taken reading the wonderful document "The HitcHiker's guide to the Smalltalk Compiler" by Vassili Bykov, [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/blob/master/Documentation/HitchHikersCompiler.md) .
 
+* [[get the current World object]].
+* [[what happens when Cuis start up]].
+* [[the main loop]]. 
 *   \[\[The Cuis scanner\]\].
 *   \[\[The Cuis parser\]\].
 *   \[\[See the compiled code\]\].
