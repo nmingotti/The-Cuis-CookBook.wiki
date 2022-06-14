@@ -48,13 +48,15 @@ pause
 * The PowerShell script by default is not runnable so we make also a Batch script to run the PowerShll script.
 ```
 ---- foo.ps1 -------------------
-Start-Process .\squeak.cog.spur_win64x64\Squeak.exe -ArgumentList .\borghiSerialExpoter.image -WindowStyle Minimized
+Start-Process .\squeak.cog.spur_win64x64\Squeak.exe -ArgumentList .\borghiSerialExpoter.image 
+                                                    -WindowStyle Minimized
 --------------------------------
 ```
 ```
 ---- foo.bat -------------------
 @echo off 
-cmd /c start /min "" powershell -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\CUIS\foo.ps1"
+cmd /c start /min "" powershell -WindowStyle Hidden -ExecutionPolicy Bypass 
+                                -File "C:\CUIS\foo.ps1"
 --------------------------------
 ```
 * Double clicking on `foo.bar` the Cuis program (that is the image `borghiSerialExporter.image`) runs.
