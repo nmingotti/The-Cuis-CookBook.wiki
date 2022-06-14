@@ -31,13 +31,6 @@ A programming language cookbook is something like _StackOverflow_, without the d
 *   [What is a .log file?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-a-.log-file%3F)
 *   [What is release of the image and VM I am running?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/What-is-release-of-the-image-and-VM-I-am-running%3F)
 
-## Scripting
-
-*   \[\[Do ENV variables affects cuis ?\]\]
-*   [How do I pass a string to be executed by Cuis when it boots ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-pass-a-string-to-be-executed-by-Cuis-when-it-boots-%3F)
-*   \[\[How do I pass a file to be executed by Cuis when it boots ?\]\]
-*  [[How to quit Cuis immediately]]. No question asked.
-
 ## Things unique to Cuis and/or Smalltalk
 
 Here are all the things that are totally unknown for anybody who never programmed in any Smalltalk.
@@ -201,6 +194,12 @@ This section is about setting Cuis to start up in the way you like it, on any im
 * [[Set your user name]]
 *   \[\[Stop the system from asking to save the image on pressing Cuis World->Quit\]\]
 *   \[\[An example of customized Cuis startup\]\] Requires only one executable script file !
+*   \[\[Do ENV variables affects cuis ?\]\]
+*   [How do I pass a string to be executed by Cuis when it boots ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-pass-a-string-to-be-executed-by-Cuis-when-it-boots-%3F)
+*   \[\[How do I pass a file to be executed by Cuis when it boots ?\]\]
+*  [[How to quit Cuis immediately]]. No question asked.
+
+
 
 ## Scripting with Cuis
 
