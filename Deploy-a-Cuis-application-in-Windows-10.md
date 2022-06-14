@@ -36,8 +36,8 @@ C:\CUIS\squeak.cog.spur_win64x64\SqueakConsole.exe C:\CUIS\borghiSerialExpoter.i
               -d "Smalltalk quit."
 pause 
 -------------------------------
+```
 * Observe that Cuis gets terminated by the `Smalltalk quit` command.
 * Observe that the `pause` command is needed to keep the CommandShell black window open after Cuis has finished running.
-```
 
 ## TODO. An application that runs in background as a minimized Window
