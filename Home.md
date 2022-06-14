@@ -103,6 +103,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 *   \[\[Make a stream from a string\]\], for reading.
 *   \[\[Write a long String with a Stream\]\]
+*  [[Write to stdout in any system]]. Not only Unix like. Useful for shell programs.
 
 ## Date and time
 
