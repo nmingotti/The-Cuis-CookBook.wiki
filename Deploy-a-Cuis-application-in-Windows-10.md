@@ -15,13 +15,13 @@
 * We want to click on an file name and run the application
 * We need to prepare a `.bat` file
 ```
------ foo1.bat ------------ 
+----- foo.bat ------------ 
 @echo off 
 start /B C:\CUIS\squeak.cog.spur_win64x64\Squeak.exe C:\CUIS\borghiSerialExpoter.image
 --------------------------
 ```
 * The `start /B` is for avoiding the popping up of the Windows `cmd` black screen
-* Just double click the `foo1.bat` file and your Cuis image `borghiSerialExporter.image` will be run.
+* Just double click the `foo.bat` file and your Cuis image `borghiSerialExporter.image` will be run.
 
 
 ## An application that produce some output in a Command Shell 
@@ -29,7 +29,7 @@ start /B C:\CUIS\squeak.cog.spur_win64x64\Squeak.exe C:\CUIS\borghiSerialExpoter
 * We load a basic image
 * We say was to want to print out with a Smalltalk string command passed as parameter
 ```
------ foo2.bat ---------------
+----- foo.bat ---------------
 @echo off  
 C:\CUIS\squeak.cog.spur_win64x64\SqueakConsole.exe C:\CUIS\borghiSerialExpoter.image 
               -d "StdIOWriteStream stdout nextPutAll: 'hello world'; newLine." 
