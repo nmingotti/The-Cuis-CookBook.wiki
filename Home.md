@@ -207,18 +207,14 @@ Is it possible to make Unix scripts with Cuis? Does it make any sense? This sect
 
 *   Initial considerations. [here](https://github.com/nmingotti/The-Cuis-CookBook/wiki/Scripting-with-Cuis---General-considerations)
 
-## Delivering an application written in Cuis
+# Delivering an application written in Cuis
 
 This sections explores ways in which you can have other people, non programmers, use the your coolest applications.
-To run the application it may be necessary to:
-* Run VM and an Image 
-* Run VM + Image + some code snippet passed as a String 
-* Run VM + Image + a script file 
+To run the application it may be necessary to: [1] Run VM and an Image [2] Run VM + Image + some code snippet passed as a String [3] Run VM + Image + a script file. 
 
-* [[Deploy a Cuis application in Linux]]
-* [[Deploy a Cuis application in Windows-10 ]]
-* [[Deploy a Cuis application in MacOS]] 
-
+* [[ Deploy a Cuis application in Linux ]]
+* [[ Deploy a Cuis application in Windows-10 ]]
+* [[ Deploy a Cuis application in MacOS ]] 
 
 
 # Morphic Cookbook
