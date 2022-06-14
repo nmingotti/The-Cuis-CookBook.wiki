@@ -198,6 +198,7 @@ This section is about setting Cuis to start up in the way you like it, on any im
 
 *   \[\[Author name and initial programmatically\]\]
 *   \[\[Set your preferred font size\]\]
+* [[Set your user name]]
 *   \[\[Stop the system from asking to save the image on pressing Cuis World->Quit\]\]
 *   \[\[An example of customized Cuis startup\]\] Requires only one executable script file !
 
