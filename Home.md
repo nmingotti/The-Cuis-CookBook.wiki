@@ -90,6 +90,7 @@ Here are all the things that are totally unknown for anybody who never programme
 *   \[\[Convert to Base64\]\]
 *   \[\[Convert strings from/to Utf8\]\]
 * Remove accents with, `'sarà' asUnaccented .    => " 'sara' "`
+*  [[Convert UTF16 to Latin1]]. This is quite useful, in Windows-10 UTF16 is called Unicode. 
 *   \[\[Jump to the next level of power, use Regex\]\] . Last in the list for complexity, but should be first for power, don't overlook this.
 
 ### Collections
