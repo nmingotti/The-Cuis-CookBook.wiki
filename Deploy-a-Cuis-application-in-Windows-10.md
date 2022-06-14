@@ -15,7 +15,7 @@
 * We want to click on an file name and run the application
 * We need to prepare a `.bat` file
 ```
------ foo.bat ------------ 
+----- foo1.bat ------------ 
 @echo off 
 start /B C:\CUIS\squeak.cog.spur_win64x64\Squeak.exe C:\CUIS\borghiSerialExpoter.image
 --------------------------
@@ -24,6 +24,20 @@ start /B C:\CUIS\squeak.cog.spur_win64x64\Squeak.exe C:\CUIS\borghiSerialExpoter
 * Just double click the `foo.bat` file and your Cuis image `borghiSerialExporter.image` will be run.
 
 
-## TODO. An application that produce some output in a Command Shell 
+## An application that produce some output in a Command Shell 
+* We want Cuis to compute something, print it out and the shell and quit
+* We load a basic image
+* We say was to want to print out with a Smalltalk string command passed as parameter
+```
+----- foo2.bat ---------------
+@echo off  
+C:\CUIS\squeak.cog.spur_win64x64\SqueakConsole.exe C:\CUIS\borghiSerialExpoter.image 
+              -d "StdIOWriteStream stdout nextPutAll: 'hello world'; newLine." 
+              -d "Smalltalk quit."
+pause 
+-------------------------------
+* Observe that Cuis gets terminated by the `Smalltalk quit` command.
+* Observe that the `pause` command is needed to keep the CommandShell black window open after Cuis has finished running.
+```
 
 ## TODO. An application that runs in background as a minimized Window
