@@ -88,6 +88,7 @@ Here are all the things that are totally unknown for anybody who never programme
 *   \[\[How to hash a string\]\]
 *   \[\[Convert to Base64\]\]
 *   \[\[Convert strings from/to Utf8\]\]
+* Remove accents with, `'sarà' asUnaccented .    => " 'sara' "`
 *   \[\[Jump to the next level of power, use Regex\]\] . Last in the list for complexity, but should be first for power, don't overlook this.
 
 ### Collections
