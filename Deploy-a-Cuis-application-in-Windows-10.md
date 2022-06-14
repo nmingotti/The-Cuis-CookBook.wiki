@@ -21,7 +21,7 @@ start /B C:\CUIS\squeak.cog.spur_win64x64\Squeak.exe C:\CUIS\borghiSerialExpoter
 --------------------------
 ```
 * The `start /B` is for avoiding the popping up of the Windows `cmd` black screen
-* Just double click the `foo.bat` file and your Cuis image `borghiSerialExporter.image` will be run.
+* Just double click the `foo1.bat` file and your Cuis image `borghiSerialExporter.image` will be run.
 
 
 ## An application that produce some output in a Command Shell 
