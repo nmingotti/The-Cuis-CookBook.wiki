@@ -2,7 +2,8 @@
 
 **Solution**. By example. Here I tell Cuis to startup with my favourite font. 
 ```bash
-$> ./sqcogspur64linuxht/squeak ./Cuis-Smalltalk-Dev/Cuis5.0-4738.image -d "Preferences veryBigFonts." 
+$> ./sqcogspur64linuxht/squeak ./Cuis-Smalltalk-Dev/Cuis5.0-4738.image 
+                               -d "Preferences veryBigFonts." 
 ```
 
 **Note**. We will see in another recipe how we can lever this string feature to boot
