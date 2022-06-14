@@ -36,7 +36,7 @@ A programming language cookbook is something like _StackOverflow_, without the d
 *   \[\[Do ENV variables affects cuis ?\]\]
 *   [How do I pass a string to be executed by Cuis when it boots ?](https://github.com/nmingotti/The-Cuis-CookBook/wiki/How-do-I-pass-a-string-to-be-executed-by-Cuis-when-it-boots-%3F)
 *   \[\[How do I pass a file to be executed by Cuis when it boots ?\]\]
-*  [How to quit Cuis immediately]. No question asked.
+*  [[How to quit Cuis immediately]]. No question asked.
 
 ## Things unique to Cuis and/or Smalltalk
 
