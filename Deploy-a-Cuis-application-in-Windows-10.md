@@ -41,4 +41,24 @@ pause
 * Observe that Cuis gets terminated by the `Smalltalk quit` command.
 * Observe that the `pause` command is needed to keep the CommandShell black window open after Cuis has finished running.
 
-## TODO. An application that runs in background as a minimized Window
+## An application that runs in background as a minimized Window
+* We want to run an application that must run in background for a while, still terminate when it has finished doing its job.
+* This is **not a service**. It is not an application that must be on for a long time. 
+* One way to make the application run minimized is to make PowerShell script
+* The PowerShell script by default is not runnable so we make also a Batch script to run the PowerShll script.
+```
+---- foo.ps1 -------------------
+Start-Process .\squeak.cog.spur_win64x64\Squeak.exe -ArgumentList .\borghiSerialExpoter.image -WindowStyle Minimized
+--------------------------------
+```
+```
+---- foo.bat -------------------
+@echo off 
+cmd /c start /min "" powershell -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\CUIS\foo.ps1"
+--------------------------------
+```
+* Double clicking on `foo.bar` the Cuis program (that is the image `borghiSerialExporter.image`) runs.
+* The Cuis GUI is minimezed by default, we can see it only if we click it
+* We see no black screen associated to the Batch file
+* We see on blue screen associated to the PowerShell file
+* This image does not terminate alone, we need to close it by hand. 
