@@ -52,6 +52,7 @@ Start-Process .\squeak.cog.spur_win64x64\Squeak.exe -ArgumentList .\borghiSerial
                                                     -WindowStyle Minimized
 --------------------------------
 ```
+* It is supposed here that `foo.ps1`, `borghiSerialExporter.image` and the directory `squeak.cog.spur_win64x64` are contained in the same directory. For this reason we use relative file positions in the script. 
 ```
 ---- foo.bat -------------------
 @echo off 
