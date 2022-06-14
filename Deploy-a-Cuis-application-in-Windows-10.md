@@ -37,6 +37,7 @@ C:\CUIS\squeak.cog.spur_win64x64\SqueakConsole.exe C:\CUIS\borghiSerialExpoter.i
 pause 
 -------------------------------
 ```
+* **ATTENTION**. Observe well that if you want to write to the WindowsCommand shell you need to run `SqeuakConsole.exe` instead of `Squeak.exe`.  
 * Observe that newlines were added for clarity, the line starting with `C:` and lasting with `quit."` is a single long line.
 * Observe that Cuis gets terminated by the `Smalltalk quit` command.
 * Observe that the `pause` command is needed to keep the CommandShell black window open after Cuis has finished running.
