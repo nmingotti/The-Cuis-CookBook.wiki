@@ -1,4 +1,5 @@
-*   Since then end of 2021 Cuis has its own [Web site](https://cuis.st/): . Keep an eye on that.
+* Since then end of 2021 Cuis has its own [Web site](https://cuis.st/) . Keep an eye on that.
+* Since 2022 Cuis has [monthly meetings](https://cuis.st/community) which are also [recorded](https://cuis.st/community#meetings-archive). The man who made this possible is *Hilaire Fernandes*. Meeting are open to beginners. We 
 
 What follow is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
 
