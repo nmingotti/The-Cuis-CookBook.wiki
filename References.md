@@ -11,7 +11,6 @@ What follow is not just a list of books and media, it is what I personally used 
 *   The [Squeak Swiki](https://wiki.squeak.org/squeak). This is kind of _MediaWiki_ for _Squeak_. You can find a lot of useful information there. But beware, some of it is outdated. Put more value on the concepts and explanations than on the code snippets.
 *   The **Squeak mailing list**. This is a developer list, but you may find somebody who is willing to assist you moving the first steps, in my case it was _Hannes Hirzel_.
 *   The **Cuis-Smalltalk mailing list**. This is a developer list but again, somebody may have time to assist you moving the first steps. In my case these people were mostly: _Juan Vuletich_ (the founder of Cuis), _Gerald Klix_, _Dave T. Lewis_, _Ken Dickey_.
-*   [The Cuis Book](https://github.com/Cuis-Smalltalk/TheCuisBook). it is probably the first place to start from if you are a beginner in Smalltalk.
 *   [Learning Cuis](https://github.com/Cuis-Smalltalk/Learning-Cuis). A lot of useful things.
 *   **Cuis Documentation directory**, see [here](https://github.com/Cuis-Smalltalk/Cuis-Smalltalk-Dev/tree/master/Documentation).
 *   **Smalltalk by Example** by _Alec Sharp_. If you are good at programming in at least another language this book is a must.
