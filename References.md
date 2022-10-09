@@ -1,4 +1,4 @@
-*   Since then end of 2021 Cuis has its own **web site**: [www.cuis-smalltalk.org](www.cuis-smalltalk.org) . Keep an eye on that.
+*   Since then end of 2021 Cuis has its own **web site**: [https://cuis.st/](cuis.st) . Keep an eye on that.
 
 What follow is not just a list of books and media, it is what I personally used and in some case I am still using to learn _Smalltalk_ and _Cuis-Smalltalk_ in particular. I follow the same order in which I discovered/red/used the resource. 
 
