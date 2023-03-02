@@ -64,7 +64,7 @@ Here are all the things that are totally unknown for anybody who never programme
 
 *   Fundamentals: \[\[numbers, strings and symbols\]\]
 
-### Strings
+### Strings (before default UTF)
 
 *   \[\[What Strings are made of and how\]\]
 *   \[\[String escape\]\]
